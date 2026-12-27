@@ -1,0 +1,39 @@
+# Detection, pretraining on Objects365 v2. Every other model except the classifiers starts from these.
+# Settings shared by all sizes.
+# Batch: the released models saw 256 images per step, over all GPUs.
+
+# Data
+dataset: obj365
+data_dir: ./datasets/obj365v2-640
+imgsz: 640
+
+# Model
+no_input_norm: true
+neck_down: scdown
+sppf_shortcut: true
+p5_context: peg_bn_attn
+p2_fusion: false
+head_type: dw_cls
+signed_ltrb: true
+
+# Losses
+l1_weight: 0.75
+
+# Training
+optimizer: muadamw
+freeze_backbone_epochs: 0
+no_freeze_stem: true
+ema_decay: 0.9998
+channels_last: true
+compile: default
+
+# Augmentation
+mosaic_prob: 1.0
+copy_paste: 0.0
+scale_jitter: 0.5
+
+# Evaluation
+eval_every_mosaic_off: true
+eval_ema: true
+eval_iou_thresh: 0.7
+precise_bn: 512

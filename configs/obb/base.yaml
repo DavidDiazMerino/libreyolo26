@@ -1,0 +1,76 @@
+# Oriented boxes, fine-tuning on DOTA-v1.0.
+# Settings shared by all sizes.
+# Batch: the released models saw 32 images per step, over all GPUs.
+
+# Data
+task: obb
+dataset: dota1
+data_dir: ./datasets
+imgsz: 1024
+num_classes: 15
+workers: 8
+prefetch: 4
+
+# Model
+lab_anneal_epochs: 0
+no_input_norm: true
+neck_down: scdown
+sppf_shortcut: true
+p5_context: peg_bn_attn
+p2_fusion: false
+head_type: dw_cls
+signed_ltrb: true
+obb_angle_tower_type: dense
+box_to_angle: true
+obb_iou: true
+obb_iou_alpha: 0.7
+
+# Losses
+l1_weight: 0.75
+obb_iou_weight: 1.0
+obb_angle_cos4_weight: 0.15
+box_weight: 7.5
+cls_weight: 0.5
+tal_alpha: 0.5
+tal_beta: 6.0
+obb_ltrb_l1_weight: 0.0
+obb_iou_neg_weight: 0.0
+
+# Training
+epochs: 60
+optimizer: muadamw
+obb_probe_epochs: 1
+warmup_epochs: 1.5
+freeze_backbone_epochs: 0
+no_freeze_stem: true
+ema_decay: 0.9995
+seed: 42
+channels_last: true
+compile: default
+
+# Augmentation
+mosaic_prob: 0.8
+mixup_prob: 0.1
+copy_paste: 0.0
+scale_jitter: 0.5
+clean_scale_jitter: 0.0
+close_mosaic: 10
+obb_rawfull_mult: 4
+obb_rare_mult: 2
+obb_degrees: 180.0
+obb_copy_paste: 0.25
+obb_vflip_prob: 0.5
+obb_rot90_prob: 0.5
+scale_min: 0.25
+scale_max: 1.85
+obb_min_side: 1.0
+obb_min_long_side: 2.0
+
+# Evaluation
+eval_interval: 4
+eval_every_mosaic_off: true
+eval_ema: true
+eval_iou_thresh: 0.45
+eval_max_det: 1500
+precise_bn: 512
+sync_interval: 6

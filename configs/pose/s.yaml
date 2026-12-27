@@ -1,0 +1,39 @@
+# LibreYOLO26s-pose.
+# Original run: v21_coco_s_pose
+extends: base.yaml
+run_name: LibreYOLO26s-pose
+
+# Model
+size: s
+backbone: hgnetv2_b2.ssld_stage2_ft_in1k
+init_ckpt: ""  # path to LibreYOLO26s.pt
+strip_lab: true
+neck_channels: "128,192,256"
+neck_depth: 1
+pan_p5_context: peg_bn_attn
+p2_bridge: none
+kpt_ch: 192
+pose_dcc_in_ch: 192
+pose_dcc_feat_ch: 112
+pose_dcc_bins: "160,224"
+pose_oks_alpha: 0.8
+
+# Losses
+pose_proxy_switch_frac: 0.4
+
+# Training
+epochs: 50
+lr: 8.5e-4
+lr_backbone_mult: 0.25
+lr_neck_mult: 0.65
+lr_head_trunk_mult: 0.5
+pose_probe_epochs: 2
+warmup_epochs: 1.5
+weight_decay: 0.05
+l2sp_weight: 0.001
+drop_path: 0.0
+
+# Augmentation
+mixup_prob: 0.1
+scale_jitter: 0.6
+close_mosaic: 5

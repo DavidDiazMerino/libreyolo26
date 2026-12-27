@@ -1,0 +1,48 @@
+# LibreYOLO26n-pose.
+# Original run: v21_coco_n_pose_v2
+extends: base.yaml
+run_name: LibreYOLO26n-pose
+
+# Model
+size: n
+backbone: hgnetv2_b0.ssld_stage2_ft_in1k
+init_ckpt: ""  # path to LibreYOLO26n.pt
+fast_stem: true
+fast_stem_act: relu
+fast_stem_mid_ch: 24
+fast_stem_refine: false
+stem_distill_steps: 0
+strip_lab: true
+neck_channels: "64,128,192"
+neck_depth: 1
+neck_act: silu
+pan_p5_context: none
+p2_bridge: none
+head_act: silu
+head_box_widths: "48,64,64"
+head_cls_widths: "64,96,128"
+kpt_ch: 112
+pose_dcc_in_ch: 112
+pose_dcc_feat_ch: 96
+pose_dcc_bins: "160,224"
+pose_oks_alpha: 0.8
+
+# Losses
+pose_proxy_switch_frac: 0.3
+
+# Training
+epochs: 85
+lr: 7.5e-4
+lr_backbone_mult: 0.15
+lr_neck_mult: 0.45
+lr_head_trunk_mult: 0.35
+pose_probe_epochs: 4
+warmup_epochs: 2.0
+weight_decay: 0.02
+l2sp_weight: 0.0025
+drop_path: 0.0
+
+# Augmentation
+mixup_prob: 0.0
+scale_jitter: 0.5
+close_mosaic: 15

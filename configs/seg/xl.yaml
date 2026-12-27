@@ -1,0 +1,30 @@
+# LibreYOLO26xl-seg.
+# Original run: v18_coco_xl_seg_v31
+extends: base.yaml
+run_name: LibreYOLO26xl-seg
+
+# Model
+size: xl
+backbone: hgnetv2_b5.ssld_stage2_ft_in1k
+init_ckpt: ""  # path to LibreYOLO26xl.pt
+strip_lab: false
+neck_channels: "304,432,544"
+neck_depth: 3
+pan_p5_context: peg_bn_attn
+p2_bridge: box
+head_box_widths: "96,128,160"
+head_cls_widths: "304,368,432"
+num_masks: 80
+proto_ch: 192
+proto_block: hybrid
+mask_ch: 128
+mask_iou_alpha: 0.65
+
+# Training
+lr: 3.5e-4
+lr_backbone_mult: 0.015
+lr_neck_mult: 0.1
+lr_head_trunk_mult: 0.1
+weight_decay: 0.08
+l2sp_weight: 0.02
+drop_path: 0.15

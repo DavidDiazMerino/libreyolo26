@@ -1,0 +1,49 @@
+# Detection, fine-tuning on COCO.
+# Settings shared by all sizes.
+# Batch: the released models saw 64 images per step, over all GPUs.
+
+# Data
+dataset: coco2017
+data_dir: ./datasets
+imgsz: 640
+workers: 8
+prefetch: 4
+
+# Model
+map_o365_head: true
+lab_anneal_epochs: 0
+no_input_norm: true
+neck_down: scdown
+sppf_shortcut: true
+p5_context: peg_bn_attn
+p2_fusion: false
+head_type: dw_cls
+signed_ltrb: true
+
+# Losses
+l1_weight: 0.75
+
+# Training
+epochs: 50
+batch: 32
+grad_accum: 1
+optimizer: muadamw
+warmup_epochs: 2.0
+freeze_backbone_epochs: 0
+no_freeze_stem: true
+ema_decay: 0.9996
+seed: 42
+channels_last: true
+compile: default
+
+# Augmentation
+mosaic_prob: 1.0
+close_mosaic: 10
+
+# Evaluation
+eval_interval: 2
+eval_every_mosaic_off: true
+eval_ema: true
+eval_iou_thresh: 0.7
+precise_bn: 512
+sync_interval: 5

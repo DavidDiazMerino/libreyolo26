@@ -1,0 +1,71 @@
+# Instance segmentation, fine-tuning on COCO.
+# Settings shared by all sizes.
+# The released models also used a mask term in the label assignment (weight 0.1). It is no longer in the code.
+# Batch: the released models saw 64 images per step, over all GPUs.
+
+# Data
+task: seg
+dataset: coco2017
+data_dir: ./datasets
+imgsz: 640
+workers: 6
+prefetch: 4
+
+# Model
+lab_anneal_epochs: 0
+no_input_norm: true
+neck_down: scdown
+sppf_shortcut: true
+p5_context: peg_bn_attn
+p2_fusion: false
+head_type: dw_cls
+signed_ltrb: true
+proto_fusion: v3_edge
+mask_tower_type: stride_aware
+box_to_mask: true
+sem_aux: true
+mask_iou: true
+
+# Losses
+l1_weight: 0.75
+soft_masks: true
+seg_weight: 7.5
+seg_dice_weight: 0.5
+seg_roi_weight: 0.8
+seg_roi_edge_weight: 1.5
+roi_mask_sz: 64
+roi_mask_expand: 1.125
+sem_aux_weight: 0.5
+mask_iou_weight: 1.0
+mask_prior_weight: 0.15
+small_p3_conflict: true
+
+# Training
+epochs: 35
+batch: 16
+grad_accum: 1
+optimizer: muadamw
+seg_probe_epochs: 3
+warmup_epochs: 1.5
+freeze_backbone_epochs: 0
+no_freeze_stem: true
+ema_decay: 0.9996
+seed: 42
+channels_last: true
+compile: default
+
+# Augmentation
+mosaic_prob: 1.0
+mixup_prob: 0.1
+copy_paste: 0.3
+scale_jitter: 0.6
+close_mosaic: 10
+
+# Evaluation
+eval_interval: 4
+eval_every_mosaic_off: true
+eval_ema: true
+eval_iou_thresh: 0.7
+eval_max_masks: 100
+precise_bn: 512
+sync_interval: 3

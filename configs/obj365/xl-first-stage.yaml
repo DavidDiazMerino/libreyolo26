@@ -1,0 +1,42 @@
+# LibreYOLO26xl-obj365. First of two stages. xl.yaml continues from its result.
+# Original run: v17_x_abl4_d3_p2box_obj365
+extends: base.yaml
+run_name: LibreYOLO26xl-obj365-first-stage
+
+# Data
+workers: 12
+prefetch: 4
+
+# Model
+size: xl
+backbone: hgnetv2_b5.ssld_stage2_ft_in1k
+backbone_ckpt: hf://Peterande/D-FINE/dfine_x_obj365.pth
+strip_lab: false
+lab_anneal_epochs: 0
+neck_channels: "304,432,544"
+neck_depth: 3
+pan_p5_context: peg_bn_attn
+p2_bridge: box
+head_box_widths: "96,128,160"
+head_cls_widths: "304,368,432"
+
+# Training
+epochs: 26
+batch: 32
+grad_accum: 2
+lr: 0.0012
+lr_schedule: cosine
+lr_min_ratio: 0.01
+lr_backbone_mult: 0.1
+warmup_epochs: 1.0
+weight_decay: 0.05
+drop_path: 0.05
+seed: 42
+
+# Augmentation
+mixup_prob: 0.15
+close_mosaic: 3
+
+# Evaluation
+eval_interval: 2
+sync_interval: 1

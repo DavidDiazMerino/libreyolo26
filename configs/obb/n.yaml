@@ -1,0 +1,35 @@
+# LibreYOLO26n-obb.
+# Original run: v24_n_obb_fast_clean
+extends: base.yaml
+run_name: LibreYOLO26n-obb
+
+# Model
+size: n
+backbone: hgnetv2_b0.ssld_stage2_ft_in1k
+init_ckpt: ""  # path to LibreYOLO26n.pt
+fast_stem: true
+fast_stem_act: relu
+fast_stem_mid_ch: 24
+fast_stem_refine: false
+stem_distill_steps: 0
+strip_lab: true
+neck_channels: "64,128,192"
+neck_depth: 1
+neck_act: silu
+pan_p5_context: none
+p2_bridge: none
+head_act: silu
+head_box_widths: "48,64,64"
+head_cls_widths: "64,96,128"
+obb_angle_ch: 32
+
+# Training
+batch: 8
+grad_accum: 1
+lr: 8.0e-4
+lr_backbone_mult: 0.4
+lr_neck_mult: 0.85
+lr_head_trunk_mult: 0.8
+weight_decay: 0.05
+l2sp_weight: 6.0e-5
+drop_path: 0.0

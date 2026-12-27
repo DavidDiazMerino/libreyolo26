@@ -1,0 +1,37 @@
+# LibreYOLO26n-seg.
+# Original run: v18_coco_n_seg_v31
+extends: base.yaml
+run_name: LibreYOLO26n-seg
+
+# Model
+size: n
+backbone: hgnetv2_b0.ssld_stage2_ft_in1k
+init_ckpt: ""  # path to LibreYOLO26n.pt
+fast_stem: true
+fast_stem_act: relu
+fast_stem_mid_ch: 24
+fast_stem_refine: false
+stem_distill_steps: 0
+strip_lab: true
+neck_channels: "64,128,192"
+neck_depth: 1
+neck_act: silu
+pan_p5_context: none
+p2_bridge: none
+head_act: silu
+head_box_widths: "48,64,64"
+head_cls_widths: "64,96,128"
+num_masks: 32
+proto_ch: 48
+proto_block: dw_pw
+mask_ch: 48
+mask_iou_alpha: 0.65
+
+# Training
+lr: 6.0e-4
+lr_backbone_mult: 0.03
+lr_neck_mult: 0.15
+lr_head_trunk_mult: 0.15
+weight_decay: 0.05
+l2sp_weight: 0.015
+drop_path: 0.0

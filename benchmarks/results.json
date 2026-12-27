@@ -1,0 +1,328 @@
+{
+ "det": {
+  "LibreYOLO26": {
+   "source": "measured, see records/",
+   "models": [
+    {"size": "n", "acc": 41.78, "params": 3.38, "flops": 8.71, "t4": 1.798},
+    {"size": "s", "acc": 50.69, "params": 9.18, "flops": 27.49, "t4": 3.781},
+    {"size": "m", "acc": 52.38, "params": 12.37, "flops": 38.67, "t4": 4.7},
+    {"size": "l", "acc": 55.97, "params": 31.39, "flops": 95.07, "t4": 8.545},
+    {"size": "xl", "acc": 57.71, "params": 55.18, "flops": 173.78, "t4": 13.997}
+   ]
+  },
+  "YOLO26": {
+   "source": "accuracy, params, FLOPs: Ultralytics docs; T4: measured",
+   "models": [
+    {"size": "n", "acc": 40.9, "params": 2.4, "flops": 5.4, "t4": 1.782},
+    {"size": "s", "acc": 48.6, "params": 9.5, "flops": 20.7, "t4": 3.046},
+    {"size": "m", "acc": 53.1, "params": 20.4, "flops": 68.2, "t4": 6.003},
+    {"size": "l", "acc": 55.0, "params": 24.8, "flops": 86.4, "t4": 7.727},
+    {"size": "x", "acc": 57.5, "params": 55.7, "flops": 193.9, "t4": 14.478}
+   ]
+  },
+  "YOLOv12": {
+   "source": "accuracy, params, FLOPs: github.com/sunsmarterjie/yolov12 (turbo); T4: measured",
+   "models": [
+    {"size": "n", "acc": 40.4, "params": 2.5, "flops": 6.0, "t4": 2.607},
+    {"size": "s", "acc": 47.6, "params": 9.1, "flops": 19.4, "t4": 4.549},
+    {"size": "m", "acc": 52.5, "params": 19.6, "flops": 59.8, "t4": 8.074},
+    {"size": "l", "acc": 53.8, "params": 26.5, "flops": 82.4, "t4": 12.621},
+    {"size": "x", "acc": 55.4, "params": 59.3, "flops": 184.6, "t4": 21.973}
+   ]
+  },
+  "YOLO11": {
+   "source": "accuracy, params, FLOPs: Ultralytics docs; T4: measured",
+   "models": [
+    {"size": "n", "acc": 39.5, "params": 2.6, "flops": 6.5, "t4": 1.738},
+    {"size": "s", "acc": 47.0, "params": 9.4, "flops": 21.5, "t4": 2.995},
+    {"size": "m", "acc": 51.5, "params": 20.1, "flops": 68.0, "t4": 5.966},
+    {"size": "l", "acc": 53.4, "params": 25.3, "flops": 86.9, "t4": 7.975},
+    {"size": "x", "acc": 54.7, "params": 56.9, "flops": 194.9, "t4": 14.601}
+   ]
+  },
+  "YOLOv8": {
+   "source": "accuracy, params, FLOPs: Ultralytics docs; T4: measured",
+   "models": [
+    {"size": "n", "acc": 37.3, "params": 3.2, "flops": 8.7, "t4": 1.651},
+    {"size": "s", "acc": 44.9, "params": 11.2, "flops": 28.6, "t4": 2.981},
+    {"size": "m", "acc": 50.2, "params": 25.9, "flops": 78.9, "t4": 6.787},
+    {"size": "l", "acc": 52.9, "params": 43.7, "flops": 165.2, "t4": 10.754},
+    {"size": "x", "acc": 53.9, "params": 68.2, "flops": 257.8, "t4": 16.71}
+   ]
+  },
+  "YOLOv9": {
+   "source": "accuracy, params, FLOPs: github.com/WongKinYiu/yolov9; T4: measured",
+   "models": [
+    {"size": "t", "acc": 38.3, "params": 2.0, "flops": 7.7, "t4": 2.596},
+    {"size": "s", "acc": 46.8, "params": 7.1, "flops": 26.4, "t4": 4.042},
+    {"size": "m", "acc": 51.4, "params": 20.0, "flops": 76.3, "t4": 7.422},
+    {"size": "c", "acc": 53.0, "params": 25.3, "flops": 102.1, "t4": 8.065},
+    {"size": "e", "acc": 55.6, "params": 57.3, "flops": 189.0, "t4": 18.806}
+   ]
+  },
+  "YOLOv10": {
+   "source": "accuracy, params, FLOPs: github.com/THU-MIG/yolov10; T4: measured",
+   "models": [
+    {"size": "n", "acc": 38.5, "params": 2.3, "flops": 6.7, "t4": 1.693},
+    {"size": "s", "acc": 46.3, "params": 7.2, "flops": 21.6, "t4": 2.988},
+    {"size": "m", "acc": 51.1, "params": 15.4, "flops": 59.1, "t4": 6.261},
+    {"size": "b", "acc": 52.5, "params": 19.1, "flops": 92.0, "t4": 7.618},
+    {"size": "l", "acc": 53.2, "params": 24.4, "flops": 120.3, "t4": 9.584},
+    {"size": "x", "acc": 54.4, "params": 29.5, "flops": 160.4, "t4": 14.043}
+   ]
+  },
+  "YOLOv13": {
+   "source": "accuracy, params, FLOPs: github.com/iMoonLab/yolov13; T4: measured",
+   "models": [
+    {"size": "n", "acc": 41.6, "params": 2.5, "flops": 6.4, "t4": 3.258},
+    {"size": "s", "acc": 48.0, "params": 9.0, "flops": 20.8, "t4": 5.486},
+    {"size": "l", "acc": 53.4, "params": 27.6, "flops": 88.4, "t4": 16.313},
+    {"size": "x", "acc": 54.8, "params": 64.0, "flops": 199.2, "t4": 26.805}
+   ]
+  },
+  "YOLO-NAS": {
+   "source": "accuracy: Deci-AI/super-gradients; params, FLOPs: counted; T4: measured",
+   "models": [
+    {"size": "s", "acc": 47.5, "params": 12.17, "flops": 31.8, "t4": 3.206},
+    {"size": "m", "acc": 51.55, "params": 31.89, "flops": 87.76, "t4": 6.339},
+    {"size": "l", "acc": 52.22, "params": 41.98, "flops": 119.83, "t4": 8.242}
+   ]
+  }
+ },
+ "seg": {
+  "LibreYOLO26": {
+   "source": "measured, see records/",
+   "models": [
+    {"size": "n", "acc": 36.32, "params": 3.61, "flops": 9.81, "t4": 2.337, "box": 41.32},
+    {"size": "s", "acc": 43.48, "params": 9.74, "flops": 31.56, "t4": 4.838, "box": 50.08},
+    {"size": "m", "acc": 45.4, "params": 13.41, "flops": 45.73, "t4": 6.085, "box": 52.16},
+    {"size": "l", "acc": 47.99, "params": 33.13, "flops": 106.12, "t4": 10.519, "box": 55.67},
+    {"size": "xl", "acc": 49.52, "params": 57.46, "flops": 189.01, "t4": 16.131, "box": 57.45}
+   ]
+  },
+  "YOLOv9": {
+   "source": "accuracy, params, FLOPs: Ultralytics docs; T4: measured",
+   "models": [
+    {"size": "c", "acc": 42.2, "params": 27.9, "flops": 159.4, "t4": 10.216},
+    {"size": "e", "acc": 44.3, "params": 60.5, "flops": 248.4, "t4": 21.029}
+   ]
+  },
+  "YOLOv8": {
+   "source": "accuracy, params, FLOPs: Ultralytics docs; T4: measured",
+   "models": [
+    {"size": "n", "acc": 30.5, "params": 3.4, "flops": 12.6, "t4": 1.958},
+    {"size": "s", "acc": 36.8, "params": 11.8, "flops": 42.6, "t4": 3.689},
+    {"size": "m", "acc": 40.8, "params": 27.3, "flops": 110.2, "t4": 8.116},
+    {"size": "l", "acc": 42.6, "params": 46.0, "flops": 220.5, "t4": 12.764},
+    {"size": "x", "acc": 43.4, "params": 71.8, "flops": 344.1, "t4": 19.952}
+   ]
+  },
+  "YOLOv12": {
+   "source": "accuracy, params, FLOPs: github.com/sunsmarterjie/yolov12; T4: measured",
+   "models": [
+    {"size": "n", "acc": 32.8, "params": 2.8, "flops": 9.9, "t4": 2.953},
+    {"size": "s", "acc": 38.6, "params": 9.8, "flops": 33.4, "t4": 5.358},
+    {"size": "m", "acc": 42.3, "params": 21.9, "flops": 115.1, "t4": 10.19},
+    {"size": "l", "acc": 43.2, "params": 28.8, "flops": 137.7, "t4": 14.704},
+    {"size": "x", "acc": 44.2, "params": 64.5, "flops": 308.7, "t4": 26.298}
+   ]
+  },
+  "YOLO11": {
+   "source": "accuracy, params, FLOPs: Ultralytics docs; T4: measured",
+   "models": [
+    {"size": "n", "acc": 32.0, "params": 2.9, "flops": 10.4, "t4": 2.066},
+    {"size": "s", "acc": 37.8, "params": 10.1, "flops": 35.5, "t4": 3.671},
+    {"size": "m", "acc": 41.5, "params": 22.4, "flops": 123.3, "t4": 8.078},
+    {"size": "l", "acc": 42.9, "params": 27.6, "flops": 142.2, "t4": 9.956},
+    {"size": "x", "acc": 43.8, "params": 62.1, "flops": 319.0, "t4": 19.258}
+   ]
+  },
+  "YOLO26": {
+   "source": "accuracy, params, FLOPs: Ultralytics docs; T4: measured",
+   "models": [
+    {"size": "n", "acc": 34.3, "params": 2.7, "flops": 9.3, "t4": 2.179},
+    {"size": "s", "acc": 40.4, "params": 10.4, "flops": 34.5, "t4": 3.867},
+    {"size": "m", "acc": 44.3, "params": 23.6, "flops": 121.7, "t4": 8.602},
+    {"size": "l", "acc": 45.9, "params": 28.0, "flops": 140.1, "t4": 10.328},
+    {"size": "x", "acc": 47.3, "params": 62.8, "flops": 314.0, "t4": 19.842}
+   ]
+  }
+ },
+ "pose": {
+  "LibreYOLO26": {
+   "source": "measured, see records/",
+   "models": [
+    {"size": "n", "acc": 56.94, "params": 4.39, "flops": 9.66, "t4": 2.051, "map50": 82.58, "acc_people_images": 57.27},
+    {"size": "s", "acc": 66.33, "params": 11.72, "flops": 30.0, "t4": 4.033, "map50": 87.72, "acc_people_images": 66.66},
+    {"size": "m", "acc": 69.0, "params": 16.69, "flops": 43.4, "t4": 4.981, "map50": 88.97, "acc_people_images": 69.37},
+    {"size": "l", "acc": 71.1, "params": 36.28, "flops": 99.25, "t4": 8.817, "map50": 90.0, "acc_people_images": 71.48},
+    {"size": "xl", "acc": 72.38, "params": 59.99, "flops": 175.26, "t4": 14.087, "map50": 90.99, "acc_people_images": 72.74}
+   ]
+  },
+  "YOLO-NAS": {
+   "source": "accuracy: Deci-AI/super-gradients; params, FLOPs: counted; T4: measured",
+   "models": [
+    {"size": "n", "acc": 59.68, "params": 6.84, "flops": 18.74, "t4": 2.533},
+    {"size": "s", "acc": 64.15, "params": 15.34, "flops": 38.22, "t4": 3.622},
+    {"size": "m", "acc": 67.87, "params": 38.92, "flops": 101.99, "t4": 7.193},
+    {"size": "l", "acc": 68.24, "params": 54.37, "flops": 144.95, "t4": 9.525}
+   ]
+  },
+  "YOLOv8": {
+   "source": "accuracy, params, FLOPs: Ultralytics docs; T4: measured",
+   "models": [
+    {"size": "n", "acc": 50.4, "params": 3.3, "flops": 9.2, "t4": 1.723},
+    {"size": "s", "acc": 60.0, "params": 11.6, "flops": 30.2, "t4": 3.165},
+    {"size": "m", "acc": 65.0, "params": 26.4, "flops": 81.0, "t4": 6.976},
+    {"size": "l", "acc": 67.6, "params": 44.4, "flops": 168.6, "t4": 10.945},
+    {"size": "x", "acc": 69.2, "params": 69.4, "flops": 263.2, "t4": 16.946}
+   ]
+  },
+  "YOLO11": {
+   "source": "accuracy, params, FLOPs: Ultralytics docs; T4: measured",
+   "models": [
+    {"size": "n", "acc": 50.0, "params": 2.9, "flops": 7.6, "t4": 1.879},
+    {"size": "s", "acc": 58.9, "params": 9.9, "flops": 23.2, "t4": 3.189},
+    {"size": "m", "acc": 64.9, "params": 20.9, "flops": 71.7, "t4": 6.253},
+    {"size": "l", "acc": 66.1, "params": 26.2, "flops": 90.7, "t4": 8.11},
+    {"size": "x", "acc": 69.5, "params": 58.8, "flops": 203.3, "t4": 15.033}
+   ]
+  },
+  "YOLO26": {
+   "source": "accuracy, params, FLOPs: Ultralytics docs; T4: measured",
+   "models": [
+    {"size": "n", "acc": 57.2, "params": 2.9, "flops": 7.5, "t4": 1.983},
+    {"size": "s", "acc": 63.0, "params": 10.4, "flops": 23.9, "t4": 3.329},
+    {"size": "m", "acc": 68.8, "params": 21.5, "flops": 73.1, "t4": 6.399},
+    {"size": "l", "acc": 70.4, "params": 25.9, "flops": 91.3, "t4": 8.208},
+    {"size": "x", "acc": 71.6, "params": 57.6, "flops": 201.7, "t4": 14.906}
+   ]
+  }
+ },
+ "obb": {
+  "LibreYOLO26": {
+   "source": "measured, see records/",
+   "models": [
+    {"size": "n", "acc": 37.22, "params": 3.5, "flops": 23.6, "t4": 4.14},
+    {"size": "s", "acc": 40.14, "params": 9.49, "flops": 73.79, "t4": 9.202},
+    {"size": "m", "acc": 41.16, "params": 12.74, "flops": 103.41, "t4": 11.285},
+    {"size": "l", "acc": 41.99, "params": 32.13, "flops": 251.7, "t4": 19.86},
+    {"size": "xl", "acc": 43.33, "params": 55.99, "flops": 454.31, "t4": 32.731}
+   ]
+  },
+  "YOLOv8": {
+   "source": "params, FLOPs: Ultralytics docs; accuracy, T4: measured",
+   "models": [
+    {"size": "n", "acc": 32.13, "params": 3.1, "flops": 21.4, "t4": 3.296},
+    {"size": "s", "acc": 35.81, "params": 11.4, "flops": 75.4, "t4": 6.382},
+    {"size": "m", "acc": 36.87, "params": 26.4, "flops": 208.6, "t4": 15.083},
+    {"size": "l", "acc": 38.43, "params": 44.5, "flops": 433.8, "t4": 23.221},
+    {"size": "x", "acc": 38.43, "params": 69.5, "flops": 676.7, "t4": 39.614}
+   ]
+  },
+  "YOLO11": {
+   "source": "params, FLOPs: Ultralytics docs; accuracy, T4: measured",
+   "models": [
+    {"size": "n", "acc": 32.55, "params": 2.7, "flops": 17.1, "t4": 3.598},
+    {"size": "s", "acc": 35.71, "params": 9.7, "flops": 57.5, "t4": 6.544},
+    {"size": "m", "acc": 37.46, "params": 20.9, "flops": 183.5, "t4": 13.598},
+    {"size": "l", "acc": 38.58, "params": 26.1, "flops": 225.8, "t4": 17.75},
+    {"size": "x", "acc": 39.18, "params": 58.8, "flops": 519.8, "t4": 34.891}
+   ]
+  },
+  "YOLO26": {
+   "source": "params, FLOPs: Ultralytics docs; accuracy, T4: measured",
+   "models": [
+    {"size": "n", "acc": 34.3, "params": 2.4, "flops": 14.8, "t4": 3.572},
+    {"size": "s", "acc": 38.16, "params": 9.8, "flops": 56.7, "t4": 6.726},
+    {"size": "m", "acc": 40.9, "params": 21.2, "flops": 184.9, "t4": 13.819},
+    {"size": "l", "acc": 41.33, "params": 25.6, "flops": 232.4, "t4": 17.725},
+    {"size": "x", "acc": 42.51, "params": 57.6, "flops": 520.1, "t4": 34.82}
+   ]
+  }
+ },
+ "cls": {
+  "LibreYOLO26": {
+   "source": "measured, see records/",
+   "models": [
+    {"size": "n", "acc": 73.36, "top5": 91.47, "params": 2.87, "flops": 0.61, "t4": 0.336},
+    {"size": "s", "acc": 75.38, "top5": 92.67, "params": 3.21, "flops": 0.97, "t4": 0.394},
+    {"size": "m", "acc": 79.88, "top5": 94.97, "params": 7.55, "flops": 2.27, "t4": 0.626},
+    {"size": "l", "acc": 82.41, "top5": 96.58, "params": 15.58, "flops": 5.46, "t4": 1.019},
+    {"size": "xl", "acc": 84.3, "top5": 97.25, "params": 35.33, "flops": 13.07, "t4": 2.004}
+   ]
+  },
+  "YOLOv8": {
+   "source": "accuracy, params, FLOPs: Ultralytics docs; T4: measured",
+   "models": [
+    {"size": "n", "acc": 69.0, "params": 2.72, "flops": 0.41, "t4": 0.39},
+    {"size": "s", "acc": 73.8, "params": 6.36, "flops": 1.53, "t4": 0.507},
+    {"size": "m", "acc": 76.8, "params": 17.04, "flops": 5.1, "t4": 1.091},
+    {"size": "l", "acc": 78.3, "params": 37.47, "flops": 12.1, "t4": 1.857},
+    {"size": "x", "acc": 79.0, "params": 57.4, "flops": 18.84, "t4": 2.672}
+   ]
+  },
+  "YOLOv12": {
+   "source": "accuracy, params, FLOPs: github.com/sunsmarterjie/yolov12; T4: measured",
+   "models": [
+    {"size": "n", "acc": 71.7, "params": 2.9, "flops": 0.5, "t4": 0.806},
+    {"size": "s", "acc": 76.4, "params": 7.2, "flops": 1.5, "t4": 0.935},
+    {"size": "m", "acc": 78.8, "params": 12.7, "flops": 4.5, "t4": 1.391},
+    {"size": "l", "acc": 79.5, "params": 16.8, "flops": 6.2, "t4": 2.13},
+    {"size": "x", "acc": 80.1, "params": 35.5, "flops": 13.7, "t4": 3.087}
+   ]
+  },
+  "YOLO11": {
+   "source": "accuracy, params, FLOPs: Ultralytics docs; T4: measured",
+   "models": [
+    {"size": "n", "acc": 70.0, "params": 2.81, "flops": 0.39, "t4": 0.498},
+    {"size": "s", "acc": 75.4, "params": 6.71, "flops": 1.47, "t4": 0.63},
+    {"size": "m", "acc": 77.3, "params": 11.62, "flops": 4.81, "t4": 0.946},
+    {"size": "l", "acc": 78.3, "params": 14.1, "flops": 6.04, "t4": 1.359},
+    {"size": "x", "acc": 79.5, "params": 29.61, "flops": 13.52, "t4": 2.192}
+   ]
+  },
+  "YOLO26": {
+   "source": "accuracy, params, FLOPs: Ultralytics docs; T4: measured",
+   "models": [
+    {"size": "n", "acc": 71.4, "params": 2.81, "flops": 0.39, "t4": 0.492},
+    {"size": "s", "acc": 76.0, "params": 6.71, "flops": 1.47, "t4": 0.634},
+    {"size": "m", "acc": 78.1, "params": 11.62, "flops": 4.81, "t4": 0.946},
+    {"size": "l", "acc": 79.0, "params": 14.1, "flops": 6.04, "t4": 1.392},
+    {"size": "x", "acc": 79.9, "params": 29.61, "flops": 13.52, "t4": 2.018}
+   ]
+  }
+ },
+ "rf100vl": {
+  "LibreYOLO26": {
+   "source": "measured, see records/rf100vl.json",
+   "models": [
+    {"size": "n", "acc": 57.72, "t4": 1.798},
+    {"size": "s", "acc": 59.71, "t4": 3.781},
+    {"size": "m", "acc": 60.19, "t4": 4.7},
+    {"size": "l", "acc": 60.91, "t4": 8.545},
+    {"size": "xl", "acc": 61.33, "t4": 13.997}
+   ]
+  },
+  "YOLO26": {
+   "source": "accuracy: Roboflow, github.com/roboflow/rf-detr, read on 2026-12-26; T4: measured, see det",
+   "models": [
+    {"size": "n", "acc": 52.0, "t4": 1.782},
+    {"size": "s", "acc": 57.0, "t4": 3.046},
+    {"size": "m", "acc": 58.7, "t4": 6.003},
+    {"size": "l", "acc": 59.3, "t4": 7.727},
+    {"size": "x", "acc": 60.0, "t4": 14.478}
+   ]
+  },
+  "YOLO11": {
+   "source": "accuracy: Roboflow, github.com/roboflow/rf-detr, read on 2026-12-26; T4: measured, see det",
+   "models": [
+    {"size": "n", "acc": 55.3, "t4": 1.738},
+    {"size": "s", "acc": 56.2, "t4": 2.995},
+    {"size": "m", "acc": 56.5, "t4": 5.966},
+    {"size": "l", "acc": 56.5, "t4": 7.975},
+    {"size": "x", "acc": 56.2, "t4": 14.601}
+   ]
+  }
+ }
+}

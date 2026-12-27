@@ -1,0 +1,47 @@
+# Image classification, fine-tuning on ImageNet-1K.
+# Settings shared by all sizes.
+
+# Data
+task: cls
+data_root: ./datasets/imagenet1k-384
+data_mode: indexed_tar
+imgsz: 224
+num_classes: 1000
+workers: 12
+prefetch: 4
+
+# Model
+pretrained: true
+strip_lab: true
+head_dim: 0
+
+# Losses
+label_smoothing: 0.1
+clean_label_smoothing: 0.05
+
+# Training
+batch: 128
+grad_accum: 1
+optimizer: muadamw
+min_lr_ratio: 0.01
+llrd: 0.9
+probe_lr: 0.0015
+warmup_epochs: 2.0
+l2sp_weight: 0.02
+grad_clip: 2.0
+ema_decay: 0.9995
+compile: true
+
+# Augmentation
+cutmix: 0.5
+mix_prob: 0.8
+rand_aug_n: 2
+rand_aug_m: 7
+reprob: 0.2
+
+# Evaluation
+eval_interval: 2
+eval_crop_pct: 0.875
+precise_bn_batches: 512
+sync_interval: 5
+export_onnx: true

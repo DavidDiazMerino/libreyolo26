@@ -1,0 +1,47 @@
+{
+ "LibreYOLO26n-obb": {
+  "sha256": "3a56cbd9cd182da0df85a2aee85a7c678be324c5dce846c67abae04c90c96ab5",
+  "all": {
+   "images": 458,
+   "mAP50_95": 37.224,
+   "mAP50": 61.221,
+   "mAP75": 38.06
+  }
+ },
+ "LibreYOLO26s-obb": {
+  "sha256": "036827766fb4c5eb066b1de7414bc7089df37c35a9123c51de39300b96e9d735",
+  "all": {
+   "images": 458,
+   "mAP50_95": 40.136,
+   "mAP50": 65.199,
+   "mAP75": 41.375
+  }
+ },
+ "LibreYOLO26m-obb": {
+  "sha256": "a6530bcb2267acf368454c24847a99f5843bf0c700aae22a65dc82ae7d2643e5",
+  "all": {
+   "images": 458,
+   "mAP50_95": 41.16,
+   "mAP50": 65.986,
+   "mAP75": 42.875
+  }
+ },
+ "LibreYOLO26l-obb": {
+  "sha256": "26ad7d27ad719860dfcef95c4ecc96e9456bb9ef79c49ed4720696ddd7733575",
+  "all": {
+   "images": 458,
+   "mAP50_95": 41.994,
+   "mAP50": 67.534,
+   "mAP75": 42.773
+  }
+ },
+ "LibreYOLO26xl-obb": {
+  "sha256": "fbc179643290ecbe6d4e1ade66c05139389a9737c8da20299e4c47c5a9923607",
+  "all": {
+   "images": 458,
+   "mAP50_95": 43.329,
+   "mAP50": 68.399,
+   "mAP75": 45.04
+  }
+ }
+}

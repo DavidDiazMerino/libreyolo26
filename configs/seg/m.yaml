@@ -1,0 +1,28 @@
+# LibreYOLO26m-seg.
+# Original run: v18c_coco_m_seg_miou
+extends: base.yaml
+run_name: LibreYOLO26m-seg
+
+# Model
+size: m
+backbone: hgnetv2_b2.ssld_stage2_ft_in1k
+init_ckpt: ""  # path to LibreYOLO26m.pt
+strip_lab: true
+neck_channels: "192,256,320"
+neck_depth: 2
+pan_p5_context: peg_bn_attn
+p2_bridge: none
+num_masks: 64
+proto_ch: 128
+proto_block: hybrid
+mask_ch: 96
+mask_iou_alpha: 0.35
+
+# Training
+lr: 6.0e-4
+lr_backbone_mult: 0.015
+lr_neck_mult: 0.1
+lr_head_trunk_mult: 0.1
+weight_decay: 0.05
+l2sp_weight: 0.02
+drop_path: 0.0

@@ -1,0 +1,7 @@
+{
+  "title": "LibreYOLO26",
+  "creators": [{ "name": "Ceccon, Xuban", "orcid": "0009-0002-1914-7101" }],
+  "license": "Apache-2.0",
+  "upload_type": "software",
+  "description": "LibreYOLO26: a family of YOLO models for detection, segmentation, pose, oriented boxes and classification. Apache 2.0. https://github.com/LibreYOLO/libreyolo26"
+}

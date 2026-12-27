@@ -1,0 +1,42 @@
+{
+ "LibreYOLO26l-cls": {
+  "sha256": "9a555779479436bdab3920a730ca164ca104dbc6d228ec6e39b9ec90b9301a4c",
+  "all": {
+   "images": 50000,
+   "top1": 82.41,
+   "top5": 96.584
+  }
+ },
+ "LibreYOLO26m-cls": {
+  "sha256": "65f99367c3786e41a847f86915a15d896891044e4f53468ad61fbe72b27bd54d",
+  "all": {
+   "images": 50000,
+   "top1": 79.882,
+   "top5": 94.966
+  }
+ },
+ "LibreYOLO26n-cls": {
+  "sha256": "b8f0e817321e6a21cc9d246ce4efc71a5a13778daf3720e132a5bc6bc4c23958",
+  "all": {
+   "images": 50000,
+   "top1": 73.36,
+   "top5": 91.474
+  }
+ },
+ "LibreYOLO26s-cls": {
+  "sha256": "6f05aab3270e023362ee713031e149cd67a7f2452393f54c0a1656d2f4d8475d",
+  "all": {
+   "images": 50000,
+   "top1": 75.382,
+   "top5": 92.672
+  }
+ },
+ "LibreYOLO26xl-cls": {
+  "sha256": "d58ce6b93129f2b4976f5c6cf32e4cc81a22607ebde309cb3808a9a345122f3e",
+  "all": {
+   "images": 50000,
+   "top1": 84.302,
+   "top5": 97.248
+  }
+ }
+}

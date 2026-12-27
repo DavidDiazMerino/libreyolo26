@@ -1,0 +1,28 @@
+# LibreYOLO26l-obb.
+# Original run: v24_l_obb_fast_clean
+extends: base.yaml
+run_name: LibreYOLO26l-obb
+
+# Model
+size: l
+backbone: hgnetv2_b4.ssld_stage2_ft_in1k
+init_ckpt: ""  # path to LibreYOLO26l.pt
+strip_lab: false
+neck_channels: "256,384,512"
+neck_depth: 3
+pan_p5_context: peg_bn_attn
+p2_bridge: box
+head_box_widths: "64,96,128"
+head_cls_widths: "256,320,384"
+obb_angle_ch: 64
+
+# Training
+batch: 4
+grad_accum: 2
+lr: 5.0e-4
+lr_backbone_mult: 0.3
+lr_neck_mult: 0.75
+lr_head_trunk_mult: 0.7
+weight_decay: 0.06
+l2sp_weight: 1.5e-4
+drop_path: 0.1

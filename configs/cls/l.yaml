@@ -1,0 +1,24 @@
+# LibreYOLO26l-cls.
+# Original run: v19_in1k_l_cls
+extends: base.yaml
+run_name: LibreYOLO26l-cls
+
+# Model
+size: l
+backbone: hgnetv2_b4.ssld_stage2_ft_in1k
+fast_stem: false
+lab_anneal_epochs: 0
+
+# Training
+epochs: 25
+lr: 3.0e-4
+lr_backbone_mult: 0.1
+probe_epochs: 0
+smart_head_init: true
+weight_decay: 0.05
+drop_path_rate: 0.15
+drop_rate: 0.2
+
+# Augmentation
+close_aug_epochs: 6
+mixup: 0.2

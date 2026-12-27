@@ -1,0 +1,47 @@
+# LibreYOLO26n-obj365.
+# Original run: v17_n_fs24_o365_e80
+extends: base.yaml
+run_name: LibreYOLO26n-obj365
+
+# Data
+workers: 4
+prefetch: 3
+
+# Model
+size: n
+backbone: hgnetv2_b0.ssld_stage2_ft_in1k
+backbone_ckpt: hf://Peterande/D-FINE/dfine_s_obj365.pth
+fast_stem: true
+fast_stem_act: relu
+fast_stem_mid_ch: 24
+fast_stem_refine: false
+stem_distill_steps: 0
+strip_lab: true
+lab_anneal_epochs: 2
+neck_channels: "64,128,192"
+neck_depth: 1
+neck_act: silu
+pan_p5_context: none
+p2_bridge: none
+head_act: silu
+head_box_widths: "48,64,64"
+head_cls_widths: "64,96,128"
+
+# Training
+epochs: 80
+batch: 32
+grad_accum: 1
+lr: 0.002
+lr_backbone_mult: 0.25
+warmup_epochs: 0.5
+weight_decay: 0.025
+drop_path: 0.0
+seed: 42
+
+# Augmentation
+mixup_prob: 0.0
+close_mosaic: 6
+
+# Evaluation
+eval_interval: 4
+sync_interval: 2

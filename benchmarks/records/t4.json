@@ -1,0 +1,2544 @@
+{
+ "gpu": "Tesla T4",
+ "tensorrt": "10.9.0.34",
+ "precision": "FP16",
+ "batch": 1,
+ "warm_up_s": 1.0,
+ "timed_runs": 300,
+ "reference": "yolov8m",
+ "reference_ms": 6.787,
+ "reference_measured_ms": [
+  6.2383,
+  6.2488,
+  6.2444,
+  6.2382,
+  6.2464,
+  6.2466,
+  6.2455,
+  6.2426,
+  6.2464,
+  6.2383,
+  6.2411,
+  6.2485,
+  6.2452,
+  6.2444,
+  6.246,
+  6.2846,
+  6.2481,
+  6.2466,
+  6.2483
+ ],
+ "drift_pct": 0.74,
+ "ok": true,
+ "models": {
+  "LibreYOLO26l": {
+   "t4_ms": 8.545,
+   "raw_ms": [
+    7.8069,
+    7.9224
+   ],
+   "spread_pct": 1.48,
+   "clock_mhz_temp_c_power_w": [
+    1470.0,
+    57.22,
+    35.71
+   ],
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ],
+   "onnx_sha256": "9780a70354945f8c5261dadedc7bfa0f8c463551e5e6ff988a07e559683bd854",
+   "params_m": 31.3922,
+   "flops_g": 95.07,
+   "attention_flops_g": 0.2458
+  },
+  "LibreYOLO26l-pose": {
+   "t4_ms": 8.817,
+   "raw_ms": [
+    8.2191,
+    8.0118
+   ],
+   "spread_pct": 2.59,
+   "clock_mhz_temp_c_power_w": [
+    1560.0,
+    57.06,
+    33.49
+   ],
+   "onnx_sha256": "be8beab8f26e63a1f40deec5c7d3f2e90cb356bf5830f606c5614f5e35a07ea5",
+   "params_m": 36.2758,
+   "flops_g": 99.247,
+   "attention_flops_g": 0.2892,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "LibreYOLO26l-seg": {
+   "t4_ms": 10.519,
+   "raw_ms": [
+    9.6355,
+    9.7282
+   ],
+   "spread_pct": 0.96,
+   "clock_mhz_temp_c_power_w": [
+    1410.0,
+    57.16,
+    67.33
+   ],
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ],
+   "onnx_sha256": "d6793ef9f05e54077980b9ab7e6a16ae06b2cc9bb36e817c15e57f6d169423f4",
+   "params_m": 33.135,
+   "flops_g": 106.1204,
+   "attention_flops_g": 0.2458
+  },
+  "LibreYOLO26m": {
+   "t4_ms": 4.7,
+   "raw_ms": [
+    4.3224,
+    4.3295
+   ],
+   "spread_pct": 0.16,
+   "clock_mhz_temp_c_power_w": [
+    1575.0,
+    57.09,
+    34.85
+   ],
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ],
+   "onnx_sha256": "c5d86e62a16800b92d04eb6d23a57feb844741a7d8c635e02009617c45aa10d5",
+   "params_m": 12.3654,
+   "flops_g": 38.6655,
+   "attention_flops_g": 0.1843
+  },
+  "LibreYOLO26m-pose": {
+   "t4_ms": 4.981,
+   "raw_ms": [
+    4.565,
+    4.604
+   ],
+   "spread_pct": 0.85,
+   "clock_mhz_temp_c_power_w": [
+    1500.0,
+    57.28,
+    33.65
+   ],
+   "onnx_sha256": "8355a37d4c85b68d89896aa1dc7b26db32b70dea752f808e0b21ecd526810398",
+   "params_m": 16.6911,
+   "flops_g": 43.3998,
+   "attention_flops_g": 0.2278,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "LibreYOLO26m-seg": {
+   "t4_ms": 6.085,
+   "raw_ms": [
+    5.559,
+    5.6416
+   ],
+   "spread_pct": 1.49,
+   "clock_mhz_temp_c_power_w": [
+    1575.0,
+    57.09,
+    36.2
+   ],
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ],
+   "onnx_sha256": "fe70f8637e9fe914dccb1bcdc12206ac2f3c0b13189be1d94ab1cfda15d795b4",
+   "params_m": 13.4095,
+   "flops_g": 45.7347,
+   "attention_flops_g": 0.1843
+  },
+  "LibreYOLO26n": {
+   "t4_ms": 1.798,
+   "raw_ms": [
+    1.6526,
+    1.6564
+   ],
+   "spread_pct": 0.23,
+   "clock_mhz_temp_c_power_w": [
+    1500.0,
+    57.59,
+    50.29
+   ],
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ],
+   "onnx_sha256": "7b95b8d1ff3a4f28546ed9d6a17dc0db1f412d6b7f433880a2321062237ec55d",
+   "params_m": 3.3773,
+   "flops_g": 8.7134,
+   "attention_flops_g": 0.0512
+  },
+  "LibreYOLO26n-pose": {
+   "t4_ms": 2.051,
+   "raw_ms": [
+    1.8804,
+    1.8944
+   ],
+   "spread_pct": 0.74,
+   "clock_mhz_temp_c_power_w": [
+    1530.0,
+    57.53,
+    37.97
+   ],
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ],
+   "onnx_sha256": "df8bedefbeb3e0a04ef55583e8d5bcce935d220b374a956529b46b662ec0186c",
+   "params_m": 4.3947,
+   "flops_g": 9.6623,
+   "attention_flops_g": 0.0796
+  },
+  "LibreYOLO26n-seg": {
+   "t4_ms": 2.337,
+   "raw_ms": [
+    2.1518,
+    2.1506
+   ],
+   "spread_pct": 0.06,
+   "clock_mhz_temp_c_power_w": [
+    1575.0,
+    57.31,
+    35.71
+   ],
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ],
+   "onnx_sha256": "9d34cc37692d11cced3940c3c495eb17a76e5cfeda6babfaab4d2e84a6971d0a",
+   "params_m": 3.6113,
+   "flops_g": 9.8146,
+   "attention_flops_g": 0.0512
+  },
+  "LibreYOLO26s": {
+   "t4_ms": 3.781,
+   "raw_ms": [
+    3.4633,
+    3.4966
+   ],
+   "spread_pct": 0.96,
+   "clock_mhz_temp_c_power_w": [
+    1575.0,
+    57.22,
+    34.55
+   ],
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ],
+   "onnx_sha256": "f3935721500d8d7b4d4f0c5caadd96441683c093174e99a348d2ac4bdfed2668",
+   "params_m": 9.1848,
+   "flops_g": 27.4899,
+   "attention_flops_g": 0.1229
+  },
+  "LibreYOLO26s-pose": {
+   "t4_ms": 4.033,
+   "raw_ms": [
+    3.7082,
+    3.7154
+   ],
+   "spread_pct": 0.19,
+   "clock_mhz_temp_c_power_w": [
+    1575.0,
+    57.19,
+    35.73
+   ],
+   "onnx_sha256": "cb53fefa715bb8bd5ce5379a136878f1f47683d8edf61233f57463df047f1597",
+   "params_m": 11.7204,
+   "flops_g": 30.0025,
+   "attention_flops_g": 0.156,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "LibreYOLO26s-seg": {
+   "t4_ms": 4.838,
+   "raw_ms": [
+    4.4301,
+    4.476
+   ],
+   "spread_pct": 1.04,
+   "clock_mhz_temp_c_power_w": [
+    1545.0,
+    57.38,
+    37.58
+   ],
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ],
+   "onnx_sha256": "3ea01981617145b694a7dc36c2d08c388416abe9b87311fb41c1bba933cdc23a",
+   "params_m": 9.7351,
+   "flops_g": 31.5567,
+   "attention_flops_g": 0.1229
+  },
+  "LibreYOLO26xl": {
+   "t4_ms": 13.997,
+   "raw_ms": [
+    12.873,
+    12.8922
+   ],
+   "spread_pct": 0.15,
+   "clock_mhz_temp_c_power_w": [
+    1530.0,
+    57.38,
+    67.33
+   ],
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ],
+   "onnx_sha256": "0a767a57dc7cb83d8aca9d8428b212e89781512688735b97e891e1e76cb3b2c0",
+   "params_m": 55.1837,
+   "flops_g": 173.7759,
+   "attention_flops_g": 0.297
+  },
+  "LibreYOLO26xl-pose": {
+   "t4_ms": 14.087,
+   "raw_ms": [
+    12.9996,
+    12.9323
+   ],
+   "spread_pct": 0.52,
+   "clock_mhz_temp_c_power_w": [
+    1575.0,
+    57.25,
+    33.96
+   ],
+   "onnx_sha256": "79106534237e61a99966d283790429a17d705daa51859b149b34492d3d841e94",
+   "params_m": 59.9939,
+   "flops_g": 175.2635,
+   "attention_flops_g": 0.3404,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "LibreYOLO26xl-seg": {
+   "t4_ms": 16.131,
+   "raw_ms": [
+    14.7481,
+    14.9449
+   ],
+   "spread_pct": 1.33,
+   "clock_mhz_temp_c_power_w": [
+    1575.0,
+    57.25,
+    35.51
+   ],
+   "onnx_sha256": "3af44d372e8384f4548ac278777cc728f7898ff6aae3bd5583a529f574fbd7e1",
+   "params_m": 57.4572,
+   "flops_g": 189.0093,
+   "attention_flops_g": 0.297,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo11l": {
+   "t4_ms": 7.975,
+   "raw_ms": [
+    7.2956,
+    7.3844
+   ],
+   "spread_pct": 1.22,
+   "clock_mhz_temp_c_power_w": [
+    1440.0,
+    57.5,
+    67.02
+   ],
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ],
+   "onnx_sha256": "0a6d6bbfc932508c67df391628b05232b220ca5675913385dc7bf5c3b7e1765e",
+   "params_m": 25.341,
+   "flops_g": 86.9102,
+   "attention_flops_g": 0.2458
+  },
+  "yolo11l-obb": {
+   "t4_ms": 17.631,
+   "raw_ms": [
+    16.2001,
+    16.255
+   ],
+   "spread_pct": 0.34,
+   "clock_mhz_temp_c_power_w": [
+    1440.0,
+    57.53,
+    33.47
+   ],
+   "onnx_sha256": "d2c61927fdfc09536cf785c762d82bf27bc649b12d5822e23b140baff76283e0",
+   "params_m": 26.1393,
+   "flops_g": 231.2144,
+   "attention_flops_g": 1.6106,
+   "input": [
+    1,
+    3,
+    1024,
+    1024
+   ]
+  },
+  "yolo11l-pose": {
+   "t4_ms": 8.11,
+   "raw_ms": [
+    7.4409,
+    7.4875
+   ],
+   "spread_pct": 0.63,
+   "clock_mhz_temp_c_power_w": [
+    1485.0,
+    57.53,
+    47.08
+   ],
+   "onnx_sha256": "3b78a82fc2a78fa5d86a7338b287b2a8fb39790e19156f6f0e3a54eea95be62f",
+   "params_m": 26.1383,
+   "flops_g": 90.3117,
+   "attention_flops_g": 0.2458,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo11l-seg": {
+   "t4_ms": 9.956,
+   "raw_ms": [
+    9.1497,
+    9.1768
+   ],
+   "spread_pct": 0.3,
+   "clock_mhz_temp_c_power_w": [
+    1410.0,
+    57.47,
+    34.0
+   ],
+   "onnx_sha256": "37583bbc428b99e2daa6af8a466d7c0a36abe645e76087d5a92adc3fc428a29a",
+   "params_m": 27.6463,
+   "flops_g": 132.1546,
+   "attention_flops_g": 0.2458,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo11m": {
+   "t4_ms": 5.966,
+   "raw_ms": [
+    5.4854,
+    5.4964
+   ],
+   "spread_pct": 0.2,
+   "clock_mhz_temp_c_power_w": [
+    1575.0,
+    57.41,
+    34.63
+   ],
+   "onnx_sha256": "7d60d95e312376dbb328784935b78c65ee36c9a5cafb3864233b50898dadb564",
+   "params_m": 20.0917,
+   "flops_g": 67.9816,
+   "attention_flops_g": 0.1229,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo11m-obb": {
+   "t4_ms": 13.696,
+   "raw_ms": [
+    12.5839,
+    12.6274
+   ],
+   "spread_pct": 0.35,
+   "clock_mhz_temp_c_power_w": [
+    1470.0,
+    57.47,
+    32.01
+   ],
+   "onnx_sha256": "4e912ea08b66ef312cd7aaf6f2c2b9251716769dff74f81a8fc45e20ba1e0b55",
+   "params_m": 20.89,
+   "flops_g": 182.7571,
+   "attention_flops_g": 0.8053,
+   "input": [
+    1,
+    3,
+    1024,
+    1024
+   ]
+  },
+  "yolo11m-pose": {
+   "t4_ms": 6.253,
+   "raw_ms": [
+    5.7552,
+    5.7548
+   ],
+   "spread_pct": 0.01,
+   "clock_mhz_temp_c_power_w": [
+    1530.0,
+    57.5,
+    34.14
+   ],
+   "onnx_sha256": "d98d1e8e8c58468b9b3d420c3aabcbcc865ab1fe7a2031f04d5ca0ca3d31a4fa",
+   "params_m": 20.889,
+   "flops_g": 71.383,
+   "attention_flops_g": 0.1229,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo11m-seg": {
+   "t4_ms": 8.078,
+   "raw_ms": [
+    7.4267,
+    7.4424
+   ],
+   "spread_pct": 0.21,
+   "clock_mhz_temp_c_power_w": [
+    1350.0,
+    57.78,
+    66.63
+   ],
+   "onnx_sha256": "ce604ffbc6053e6e98ca91f847b93f87e8ea73f6480dcc953b54497c0c4f191a",
+   "params_m": 22.397,
+   "flops_g": 113.226,
+   "attention_flops_g": 0.1229,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo11n": {
+   "t4_ms": 1.738,
+   "raw_ms": [
+    1.5945,
+    1.6054
+   ],
+   "spread_pct": 0.68,
+   "clock_mhz_temp_c_power_w": [
+    1515.0,
+    58.06,
+    64.68
+   ],
+   "onnx_sha256": "dba5f78941f25697ac7daabd3465a829c3a7fefa2dbba36f227c852551e22ed9",
+   "params_m": 2.6162,
+   "flops_g": 6.4811,
+   "attention_flops_g": 0.0614,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo11n-obb": {
+   "t4_ms": 3.529,
+   "raw_ms": [
+    3.2485,
+    3.2478
+   ],
+   "spread_pct": 0.02,
+   "clock_mhz_temp_c_power_w": [
+    1500.0,
+    57.66,
+    67.91
+   ],
+   "onnx_sha256": "c664bc0abbfdb417641b769d958851f3541a57c43658bcacb93e59a0626fea01",
+   "params_m": 2.6566,
+   "flops_g": 16.8218,
+   "attention_flops_g": 0.4027,
+   "input": [
+    1,
+    3,
+    1024,
+    1024
+   ]
+  },
+  "yolo11n-pose": {
+   "t4_ms": 1.879,
+   "raw_ms": [
+    1.7264,
+    1.7329
+   ],
+   "spread_pct": 0.38,
+   "clock_mhz_temp_c_power_w": [
+    1545.0,
+    57.94,
+    39.98
+   ],
+   "onnx_sha256": "3d328ec07c1e6936b8f01960ad466805af8e948565380bb73d66c11b8b9d193f",
+   "params_m": 2.8665,
+   "flops_g": 7.4055,
+   "attention_flops_g": 0.0614,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo11n-seg": {
+   "t4_ms": 2.066,
+   "raw_ms": [
+    1.8957,
+    1.9067
+   ],
+   "spread_pct": 0.58,
+   "clock_mhz_temp_c_power_w": [
+    1530.0,
+    58.09,
+    68.54
+   ],
+   "onnx_sha256": "3b4c595f89a561d2d188a9db5fbddfa54b425b42a188c9125db7ce82c5aa8eca",
+   "params_m": 2.8687,
+   "flops_g": 9.7398,
+   "attention_flops_g": 0.0614,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo11s": {
+   "t4_ms": 2.995,
+   "raw_ms": [
+    2.7546,
+    2.7589
+   ],
+   "spread_pct": 0.16,
+   "clock_mhz_temp_c_power_w": [
+    1545.0,
+    57.88,
+    41.43
+   ],
+   "onnx_sha256": "e0663ee93f66745225bc70668da6c20011ddb07d45bf7c8d8d534e1b773be49c",
+   "params_m": 9.4438,
+   "flops_g": 21.4669,
+   "attention_flops_g": 0.1229,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo11s-obb": {
+   "t4_ms": 6.457,
+   "raw_ms": [
+    5.9137,
+    5.9717
+   ],
+   "spread_pct": 0.98,
+   "clock_mhz_temp_c_power_w": [
+    1545.0,
+    57.75,
+    34.14
+   ],
+   "onnx_sha256": "204f86b47b1b47c9b9f84c301ed8a1f5eb7297f2cd1b8c4c90b86d1609b14576",
+   "params_m": 9.7046,
+   "flops_g": 57.1091,
+   "attention_flops_g": 0.8053,
+   "input": [
+    1,
+    3,
+    1024,
+    1024
+   ]
+  },
+  "yolo11s-pose": {
+   "t4_ms": 3.189,
+   "raw_ms": [
+    2.9296,
+    2.941
+   ],
+   "spread_pct": 0.39,
+   "clock_mhz_temp_c_power_w": [
+    1440.0,
+    57.97,
+    68.16
+   ],
+   "onnx_sha256": "149511abb1aa3cfa19e5939bba72f4c1196058ca7ec394e822765288e61cbb0c",
+   "params_m": 9.9029,
+   "flops_g": 23.05,
+   "attention_flops_g": 0.1229,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo11s-seg": {
+   "t4_ms": 3.671,
+   "raw_ms": [
+    3.3791,
+    3.3779
+   ],
+   "spread_pct": 0.04,
+   "clock_mhz_temp_c_power_w": [
+    1410.0,
+    58.16,
+    47.64
+   ],
+   "onnx_sha256": "a07571f05ff2c29cd3c38c82b0c9e28e2faa5fef7d7632fa6204b02874a4bbbc",
+   "params_m": 10.0978,
+   "flops_g": 32.9504,
+   "attention_flops_g": 0.1229,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo11x": {
+   "t4_ms": 14.601,
+   "raw_ms": [
+    13.4385,
+    13.439
+   ],
+   "spread_pct": 0.0,
+   "clock_mhz_temp_c_power_w": [
+    1320.0,
+    57.91,
+    44.41
+   ],
+   "onnx_sha256": "4b5a92b1a341ca15f2ee6c63e0f2762034c40eb2622be18dc848d7fc2e6525e8",
+   "params_m": 56.9194,
+   "flops_g": 194.9038,
+   "attention_flops_g": 0.3686,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo11x-obb": {
+   "t4_ms": 35.208,
+   "raw_ms": [
+    32.3715,
+    32.4391
+   ],
+   "spread_pct": 0.21,
+   "clock_mhz_temp_c_power_w": [
+    1005.0,
+    57.72,
+    66.95
+   ],
+   "onnx_sha256": "db6defce7a6f6fd4d54487feb8ac3aae192a2955bc6ce65f153aac80ac1fd18a",
+   "params_m": 58.7529,
+   "flops_g": 519.1181,
+   "attention_flops_g": 2.4159,
+   "input": [
+    1,
+    3,
+    1024,
+    1024
+   ]
+  },
+  "yolo11x-pose": {
+   "t4_ms": 15.033,
+   "raw_ms": [
+    13.8298,
+    13.8432
+   ],
+   "spread_pct": 0.1,
+   "clock_mhz_temp_c_power_w": [
+    1455.0,
+    57.78,
+    68.64
+   ],
+   "onnx_sha256": "bbdf10277aadfd363873ee79e3c725de5692a1d9d63cb744bf576272a57db926",
+   "params_m": 58.7513,
+   "flops_g": 202.7708,
+   "attention_flops_g": 0.3686,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo11x-seg": {
+   "t4_ms": 19.258,
+   "raw_ms": [
+    17.6897,
+    17.7612
+   ],
+   "spread_pct": 0.4,
+   "clock_mhz_temp_c_power_w": [
+    1380.0,
+    57.84,
+    32.12
+   ],
+   "onnx_sha256": "130536eacb524062639b59da0292a596c44d49e094641a65ddf7feedbf092ed1",
+   "params_m": 62.0945,
+   "flops_g": 296.3634,
+   "attention_flops_g": 0.3686,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo26l": {
+   "t4_ms": 7.727,
+   "raw_ms": [
+    7.0865,
+    7.1366
+   ],
+   "spread_pct": 0.71,
+   "clock_mhz_temp_c_power_w": [
+    1440.0,
+    58.0,
+    34.18
+   ],
+   "onnx_sha256": "d4337e84edb04ce41a270c8d37fa9e2200da96e770eedad5806b7c95de93ba41",
+   "params_m": 24.8074,
+   "flops_g": 86.427,
+   "attention_flops_g": 0.3686,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo26l-obb": {
+   "t4_ms": 17.642,
+   "raw_ms": [
+    16.2114,
+    16.2643
+   ],
+   "spread_pct": 0.33,
+   "clock_mhz_temp_c_power_w": [
+    1290.0,
+    58.06,
+    67.79
+   ],
+   "onnx_sha256": "a1a2a52ef4723d401b22a31c47f2c41ff44d9c3b24b7cca35630f5d7c5fb6096",
+   "params_m": 25.6058,
+   "flops_g": 229.9775,
+   "attention_flops_g": 2.4159,
+   "input": [
+    1,
+    3,
+    1024,
+    1024
+   ]
+  },
+  "yolo26l-pose": {
+   "t4_ms": 8.208,
+   "raw_ms": [
+    7.5568,
+    7.5523
+   ],
+   "spread_pct": 0.06,
+   "clock_mhz_temp_c_power_w": [
+    1470.0,
+    58.09,
+    67.91
+   ],
+   "onnx_sha256": "8cc8f94727b48ecc5d1bd51b901f34f8089e533bfbbd9539070ecc2fa511a8b4",
+   "params_m": 25.9345,
+   "flops_g": 91.326,
+   "attention_flops_g": 0.3686,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo26l-seg": {
+   "t4_ms": 10.328,
+   "raw_ms": [
+    9.4942,
+    9.5173
+   ],
+   "spread_pct": 0.24,
+   "clock_mhz_temp_c_power_w": [
+    1485.0,
+    58.03,
+    66.2
+   ],
+   "onnx_sha256": "86c1bc85f8415bb142f53fec1eef304153fd191aafeb6365b4df6b373128618f",
+   "params_m": 27.9654,
+   "flops_g": 139.7455,
+   "attention_flops_g": 0.3686,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo26m": {
+   "t4_ms": 6.003,
+   "raw_ms": [
+    5.5193,
+    5.5318
+   ],
+   "spread_pct": 0.23,
+   "clock_mhz_temp_c_power_w": [
+    1545.0,
+    58.09,
+    36.87
+   ],
+   "onnx_sha256": "017ffdee7f7b60a9cf5f203f283345bdcd60a89ba2707202a0d20ed72dfab304",
+   "params_m": 20.4111,
+   "flops_g": 68.18,
+   "attention_flops_g": 0.2458,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo26m-obb": {
+   "t4_ms": 13.832,
+   "raw_ms": [
+    12.6782,
+    12.7836
+   ],
+   "spread_pct": 0.83,
+   "clock_mhz_temp_c_power_w": [
+    1485.0,
+    57.97,
+    32.49
+   ],
+   "onnx_sha256": "3b637ce8d96a5cf8a57552a50c4de71939edb8a4acaa9146fa06ae1ae776589d",
+   "params_m": 21.2095,
+   "flops_g": 183.265,
+   "attention_flops_g": 1.6106,
+   "input": [
+    1,
+    3,
+    1024,
+    1024
+   ]
+  },
+  "yolo26m-pose": {
+   "t4_ms": 6.399,
+   "raw_ms": [
+    5.8885,
+    5.8899
+   ],
+   "spread_pct": 0.02,
+   "clock_mhz_temp_c_power_w": [
+    1530.0,
+    57.88,
+    33.85
+   ],
+   "onnx_sha256": "ab53235b377c305899bfe88d51a6724839fe5d200e55e1016889c79e4973fbe1",
+   "params_m": 21.5382,
+   "flops_g": 73.0789,
+   "attention_flops_g": 0.2458,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo26m-seg": {
+   "t4_ms": 8.602,
+   "raw_ms": [
+    7.9236,
+    7.9114
+   ],
+   "spread_pct": 0.15,
+   "clock_mhz_temp_c_power_w": [
+    1425.0,
+    58.0,
+    62.33
+   ],
+   "onnx_sha256": "13ea8be63ff609f7a4db09dc5e0c5e0abc6ef446c75844b99ae8e34b79366294",
+   "params_m": 23.5691,
+   "flops_g": 121.4984,
+   "attention_flops_g": 0.2458,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo26n": {
+   "t4_ms": 1.782,
+   "raw_ms": [
+    1.6445,
+    1.636
+   ],
+   "spread_pct": 0.53,
+   "clock_mhz_temp_c_power_w": [
+    1515.0,
+    58.47,
+    63.44
+   ],
+   "onnx_sha256": "d3a98b96f772cc712656df8b48472648c56dbdf1a4a6cc8fb9bb816afc00d932",
+   "params_m": 2.4089,
+   "flops_g": 5.3574,
+   "attention_flops_g": 0.1229,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo26n-obb": {
+   "t4_ms": 3.507,
+   "raw_ms": [
+    3.2263,
+    3.2297
+   ],
+   "spread_pct": 0.1,
+   "clock_mhz_temp_c_power_w": [
+    1500.0,
+    58.03,
+    38.34
+   ],
+   "onnx_sha256": "b70f116a4128130c6e9185ba60a8bdb1053d583c275af86e31de3ddb365c04d5",
+   "params_m": 2.4493,
+   "flops_g": 13.9453,
+   "attention_flops_g": 0.8053,
+   "input": [
+    1,
+    3,
+    1024,
+    1024
+   ]
+  },
+  "yolo26n-pose": {
+   "t4_ms": 1.983,
+   "raw_ms": [
+    1.8243,
+    1.8264
+   ],
+   "spread_pct": 0.12,
+   "clock_mhz_temp_c_power_w": [
+    1515.0,
+    58.31,
+    69.72
+   ],
+   "onnx_sha256": "e4ea3e0f3fb7c11dd73879117f1489274c3498b08d56b86d3abc869a5597e6c2",
+   "params_m": 2.9265,
+   "flops_g": 7.4489,
+   "attention_flops_g": 0.1229,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo26n-seg": {
+   "t4_ms": 2.179,
+   "raw_ms": [
+    2.005,
+    2.0059
+   ],
+   "spread_pct": 0.04,
+   "clock_mhz_temp_c_power_w": [
+    1575.0,
+    58.0,
+    37.26
+   ],
+   "onnx_sha256": "2bdaec0a8708724b6314fa2dc28422a9c71580c144c513a0755f48525095ee73",
+   "params_m": 2.723,
+   "flops_g": 9.1274,
+   "attention_flops_g": 0.1229,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo26s": {
+   "t4_ms": 3.046,
+   "raw_ms": [
+    2.7998,
+    2.8072
+   ],
+   "spread_pct": 0.26,
+   "clock_mhz_temp_c_power_w": [
+    1440.0,
+    58.28,
+    69.81
+   ],
+   "onnx_sha256": "9ae2d5443292f3dc9e8bc18f7378ebab04c2a7c3f0379b73d74e692b4d622eba",
+   "params_m": 9.4961,
+   "flops_g": 20.6875,
+   "attention_flops_g": 0.2458,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo26s-obb": {
+   "t4_ms": 6.606,
+   "raw_ms": [
+    6.0764,
+    6.0842
+   ],
+   "spread_pct": 0.13,
+   "clock_mhz_temp_c_power_w": [
+    1395.0,
+    58.22,
+    34.06
+   ],
+   "onnx_sha256": "412ccded2dce8b9f1b8d2dfd0eef0cb8609e11ae55f4cd467c97aa0201707774",
+   "params_m": 9.757,
+   "flops_g": 55.1137,
+   "attention_flops_g": 1.6106,
+   "input": [
+    1,
+    3,
+    1024,
+    1024
+   ]
+  },
+  "yolo26s-pose": {
+   "t4_ms": 3.329,
+   "raw_ms": [
+    3.0599,
+    3.068
+   ],
+   "spread_pct": 0.26,
+   "clock_mhz_temp_c_power_w": [
+    1440.0,
+    58.41,
+    68.25
+   ],
+   "onnx_sha256": "38bfe5eb9ca90c76e7b4209527ae9ecec0df8decff6a1829100b9c3f1de86f91",
+   "params_m": 10.3598,
+   "flops_g": 23.8762,
+   "attention_flops_g": 0.2458,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo26s-seg": {
+   "t4_ms": 3.867,
+   "raw_ms": [
+    3.5512,
+    3.5671
+   ],
+   "spread_pct": 0.45,
+   "clock_mhz_temp_c_power_w": [
+    1425.0,
+    58.28,
+    62.46
+   ],
+   "onnx_sha256": "4b737ee191a0782c6eaf30ffd7d979eeb120e02a6a5eefccc95a2af24efa1b84",
+   "params_m": 10.3963,
+   "flops_g": 34.2157,
+   "attention_flops_g": 0.2458,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo26x": {
+   "t4_ms": 14.478,
+   "raw_ms": [
+    13.309,
+    13.3418
+   ],
+   "spread_pct": 0.25,
+   "clock_mhz_temp_c_power_w": [
+    1515.0,
+    58.0,
+    34.3
+   ],
+   "onnx_sha256": "e2e9ac9058d416220acc28d1e53af1ee2819e92dc4fc85a93352b277f3d0ec90",
+   "params_m": 55.7259,
+   "flops_g": 193.865,
+   "attention_flops_g": 0.553,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo26x-obb": {
+   "t4_ms": 35.195,
+   "raw_ms": [
+    32.3788,
+    32.4076
+   ],
+   "spread_pct": 0.09,
+   "clock_mhz_temp_c_power_w": [
+    1245.0,
+    58.12,
+    66.24
+   ],
+   "onnx_sha256": "c5bc897e1247c3a6aa54b4b7af768f54e83515b2d28cb0f9f71fd6bd607adffb",
+   "params_m": 57.5595,
+   "flops_g": 516.4587,
+   "attention_flops_g": 3.6239,
+   "input": [
+    1,
+    3,
+    1024,
+    1024
+   ]
+  },
+  "yolo26x-pose": {
+   "t4_ms": 14.906,
+   "raw_ms": [
+    13.7121,
+    13.7272
+   ],
+   "spread_pct": 0.11,
+   "clock_mhz_temp_c_power_w": [
+    1320.0,
+    58.0,
+    63.96
+   ],
+   "onnx_sha256": "e182d585037fc17f0a3c41fd008d4e7afb8b655de3f67fe1b96d97f826870ef2",
+   "params_m": 57.5578,
+   "flops_g": 201.732,
+   "attention_flops_g": 0.553,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolo26x-seg": {
+   "t4_ms": 19.842,
+   "raw_ms": [
+    18.2553,
+    18.2703
+   ],
+   "spread_pct": 0.08,
+   "clock_mhz_temp_c_power_w": [
+    1140.0,
+    58.03,
+    57.88
+   ],
+   "onnx_sha256": "9b771588b429760ebadca00872860e5e12daf818daa2508c7354e29a678adc98",
+   "params_m": 62.8191,
+   "flops_g": 313.4911,
+   "attention_flops_g": 0.553,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolonasl": {
+   "t4_ms": 8.242,
+   "raw_ms": [
+    7.5817,
+    7.5894
+   ],
+   "spread_pct": 0.1,
+   "clock_mhz_temp_c_power_w": [
+    1560.0,
+    57.97,
+    39.32
+   ],
+   "onnx_sha256": "29264bbe15b32be0a17932fbf8484d726884b6511ad2d2165573158a84983e9d",
+   "params_m": 41.985,
+   "flops_g": 119.8342,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolonasl-pose": {
+   "t4_ms": 9.525,
+   "raw_ms": [
+    8.7644,
+    8.7689
+   ],
+   "spread_pct": 0.05,
+   "clock_mhz_temp_c_power_w": [
+    1500.0,
+    58.03,
+    34.26
+   ],
+   "onnx_sha256": "c664aef9de04da6c19a1b30889e79245d3ceae1be29f7fca029ed2b5e624e411",
+   "params_m": 54.371,
+   "flops_g": 144.9476,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolonasm": {
+   "t4_ms": 6.339,
+   "raw_ms": [
+    5.7815,
+    5.8866
+   ],
+   "spread_pct": 1.82,
+   "clock_mhz_temp_c_power_w": [
+    1485.0,
+    58.09,
+    48.03
+   ],
+   "onnx_sha256": "09379f470a7d6a15390a4b38706fe3a6638d6753b72e5d2aab076b0eb949def1",
+   "params_m": 31.894,
+   "flops_g": 87.7597,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolonasm-pose": {
+   "t4_ms": 7.193,
+   "raw_ms": [
+    6.6233,
+    6.6174
+   ],
+   "spread_pct": 0.09,
+   "clock_mhz_temp_c_power_w": [
+    1455.0,
+    58.16,
+    66.5
+   ],
+   "onnx_sha256": "968135f3085ec2be433dc2406b959323ba1f7957d47c2a4920760d952bd564fb",
+   "params_m": 38.9164,
+   "flops_g": 101.9941,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolonasn-pose": {
+   "t4_ms": 2.533,
+   "raw_ms": [
+    2.3305,
+    2.3327
+   ],
+   "spread_pct": 0.09,
+   "clock_mhz_temp_c_power_w": [
+    1575.0,
+    58.09,
+    35.02
+   ],
+   "onnx_sha256": "e7603070c2c30767453ecc4bf533a6474dd9b11f26f317f9bd7c7788413136a4",
+   "params_m": 6.8436,
+   "flops_g": 18.7366,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolonass": {
+   "t4_ms": 3.206,
+   "raw_ms": [
+    2.9427,
+    2.9587
+   ],
+   "spread_pct": 0.54,
+   "clock_mhz_temp_c_power_w": [
+    1440.0,
+    58.28,
+    68.65
+   ],
+   "onnx_sha256": "791f557dc2aa4d32b3a5a6b4cddbdfe52b875e19b5c268caa7410f119831f19f",
+   "params_m": 12.1676,
+   "flops_g": 31.7972,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolonass-pose": {
+   "t4_ms": 3.622,
+   "raw_ms": [
+    3.3356,
+    3.3313
+   ],
+   "spread_pct": 0.13,
+   "clock_mhz_temp_c_power_w": [
+    1575.0,
+    58.0,
+    37.85
+   ],
+   "onnx_sha256": "8d26122fef3e96e80157e52d9c400e26b1b7c0ecc911f0a3d9e1251a767388c5",
+   "params_m": 15.3377,
+   "flops_g": 38.2198,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov10b": {
+   "t4_ms": 7.618,
+   "raw_ms": [
+    7.0089,
+    7.0149
+   ],
+   "spread_pct": 0.09,
+   "clock_mhz_temp_c_power_w": [
+    1395.0,
+    58.28,
+    68.23
+   ],
+   "onnx_sha256": "31604b8ba6b4e8563aadc1ce14e1d65df2565572999bd25cb589cca835095ca6",
+   "params_m": 19.0658,
+   "flops_g": 91.9538,
+   "attention_flops_g": 0.1229,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov10l": {
+   "t4_ms": 9.584,
+   "raw_ms": [
+    8.8187,
+    8.8234
+   ],
+   "spread_pct": 0.05,
+   "clock_mhz_temp_c_power_w": [
+    1395.0,
+    58.19,
+    33.79
+   ],
+   "onnx_sha256": "88a633a30a38ba67d848f01fb2ae264a967aa7f4281f259148d347350217cacd",
+   "params_m": 24.371,
+   "flops_g": 120.3391,
+   "attention_flops_g": 0.1229,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov10m": {
+   "t4_ms": 6.261,
+   "raw_ms": [
+    5.781,
+    5.7436
+   ],
+   "spread_pct": 0.65,
+   "clock_mhz_temp_c_power_w": [
+    1380.0,
+    58.25,
+    67.27
+   ],
+   "onnx_sha256": "d2a687bca9624c758b1f149f4e2bcb3478a77c4a60900702eef7358d00bfbbc8",
+   "params_m": 15.3595,
+   "flops_g": 59.0981,
+   "attention_flops_g": 0.1382,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov10n": {
+   "t4_ms": 1.693,
+   "raw_ms": [
+    1.5583,
+    1.5579
+   ],
+   "spread_pct": 0.02,
+   "clock_mhz_temp_c_power_w": [
+    1545.0,
+    58.31,
+    35.2
+   ],
+   "onnx_sha256": "06bff41cec30e4533e78d62100f8ad356451006a06f9abec7f0c6af55334e6d6",
+   "params_m": 2.2993,
+   "flops_g": 6.696,
+   "attention_flops_g": 0.0614,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov10s": {
+   "t4_ms": 2.988,
+   "raw_ms": [
+    2.7526,
+    2.7483
+   ],
+   "spread_pct": 0.16,
+   "clock_mhz_temp_c_power_w": [
+    1530.0,
+    58.12,
+    42.78
+   ],
+   "onnx_sha256": "03df1a583540c4d2fa0e64a9dd09c871acd803206ba08d5166dadba9630f8061",
+   "params_m": 7.249,
+   "flops_g": 21.5797,
+   "attention_flops_g": 0.1229,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov10x": {
+   "t4_ms": 14.043,
+   "raw_ms": [
+    12.923,
+    12.9277
+   ],
+   "spread_pct": 0.04,
+   "clock_mhz_temp_c_power_w": [
+    1545.0,
+    57.94,
+    34.81
+   ],
+   "onnx_sha256": "d88f84f706589219d2e95b5683bc198682531916366fe1e33d9f29dfcdb16312",
+   "params_m": 29.4736,
+   "flops_g": 160.382,
+   "attention_flops_g": 0.1536,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov12l": {
+   "t4_ms": 12.621,
+   "raw_ms": [
+    11.6199,
+    11.6128
+   ],
+   "spread_pct": 0.06,
+   "clock_mhz_temp_c_power_w": [
+    1530.0,
+    57.97,
+    37.02
+   ],
+   "onnx_sha256": "d80919f12d2928e24ff4264c117f677d5f192af6e86629c2b7b9b228f3093cb8",
+   "params_m": 26.4542,
+   "flops_g": 82.3927,
+   "attention_flops_g": 6.5536,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov12l-seg": {
+   "t4_ms": 14.704,
+   "raw_ms": [
+    13.5249,
+    13.5418
+   ],
+   "spread_pct": 0.13,
+   "clock_mhz_temp_c_power_w": [
+    1335.0,
+    58.16,
+    68.01
+   ],
+   "onnx_sha256": "ac575a97a134ae29d1d31be58a38bf6d41197d18fea0be6c2bcefa71d83415fd",
+   "params_m": 28.7595,
+   "flops_g": 127.6371,
+   "attention_flops_g": 6.5536,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov12m": {
+   "t4_ms": 8.074,
+   "raw_ms": [
+    7.4195,
+    7.444
+   ],
+   "spread_pct": 0.33,
+   "clock_mhz_temp_c_power_w": [
+    1545.0,
+    57.81,
+    34.12
+   ],
+   "onnx_sha256": "c9be8c0fc7dcd34952676fae6b12c9d09f417e84ad14a9f5b2bc7712ba59bfb1",
+   "params_m": 19.6382,
+   "flops_g": 59.7984,
+   "attention_flops_g": 3.2768,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov12m-seg": {
+   "t4_ms": 10.19,
+   "raw_ms": [
+    9.3759,
+    9.3817
+   ],
+   "spread_pct": 0.06,
+   "clock_mhz_temp_c_power_w": [
+    1380.0,
+    57.91,
+    68.73
+   ],
+   "onnx_sha256": "dde7c5c7cf65f711d356337dbd6038a62cccf74d5d9b41f9cae31304f5bd79c7",
+   "params_m": 21.9435,
+   "flops_g": 105.0428,
+   "attention_flops_g": 3.2768,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov12n": {
+   "t4_ms": 2.607,
+   "raw_ms": [
+    2.3929,
+    2.4066
+   ],
+   "spread_pct": 0.57,
+   "clock_mhz_temp_c_power_w": [
+    1560.0,
+    58.03,
+    71.8
+   ],
+   "onnx_sha256": "652a339ecf5843aab00c061c5b6585666a05ae761212f841f06ed3c8e2a31ad7",
+   "params_m": 2.5424,
+   "flops_g": 5.9866,
+   "attention_flops_g": 0.983,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov12n-seg": {
+   "t4_ms": 2.953,
+   "raw_ms": [
+    2.7177,
+    2.718
+   ],
+   "spread_pct": 0.01,
+   "clock_mhz_temp_c_power_w": [
+    1455.0,
+    58.12,
+    68.34
+   ],
+   "onnx_sha256": "17be7d0bdc1e2e308c7fd7b510d201a16f18f8ec480ac9bd5f972e2884961a8a",
+   "params_m": 2.7949,
+   "flops_g": 9.2454,
+   "attention_flops_g": 0.983,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov12s": {
+   "t4_ms": 4.549,
+   "raw_ms": [
+    4.1941,
+    4.1803
+   ],
+   "spread_pct": 0.33,
+   "clock_mhz_temp_c_power_w": [
+    1425.0,
+    58.03,
+    36.57
+   ],
+   "onnx_sha256": "13eae6311526bf7b97bd48ef65856f5587f4235c92b6f9366bb0def5f53b8406",
+   "params_m": 9.1052,
+   "flops_g": 19.4293,
+   "attention_flops_g": 1.9661,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov12s-seg": {
+   "t4_ms": 5.358,
+   "raw_ms": [
+    4.9418,
+    4.9212
+   ],
+   "spread_pct": 0.42,
+   "clock_mhz_temp_c_power_w": [
+    1455.0,
+    57.94,
+    39.37
+   ],
+   "onnx_sha256": "f25905ca29a8e2ad682a9bc30e8ab9ca9b7662f231aec06066c2aa90aa7932a9",
+   "params_m": 9.7592,
+   "flops_g": 30.9129,
+   "attention_flops_g": 1.9661,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov12x": {
+   "t4_ms": 21.973,
+   "raw_ms": [
+    20.2341,
+    20.2134
+   ],
+   "spread_pct": 0.1,
+   "clock_mhz_temp_c_power_w": [
+    1485.0,
+    57.72,
+    66.79
+   ],
+   "onnx_sha256": "a2d57c4bebfc470514bdd33c480be7887d5389bb9754818e21b7e08e0d78c964",
+   "params_m": 59.3357,
+   "flops_g": 184.5886,
+   "attention_flops_g": 9.8304,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov12x-seg": {
+   "t4_ms": 26.298,
+   "raw_ms": [
+    24.1439,
+    24.2649
+   ],
+   "spread_pct": 0.5,
+   "clock_mhz_temp_c_power_w": [
+    1320.0,
+    57.81,
+    67.58
+   ],
+   "onnx_sha256": "44e00e3d6c449a9e3b4970207bd3ab0215ad29cc2cee80c9c0bdfe24dc7694a8",
+   "params_m": 64.5108,
+   "flops_g": 286.0482,
+   "attention_flops_g": 9.8304,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov13l": {
+   "t4_ms": 16.313,
+   "raw_ms": [
+    15.0149,
+    15.0143
+   ],
+   "spread_pct": 0.0,
+   "clock_mhz_temp_c_power_w": [
+    1545.0,
+    57.66,
+    46.03
+   ],
+   "onnx_sha256": "5394ba88236b82058858af2e7aae9764fdabc33c44c2d3bc20c7d1556f7cecfd",
+   "params_m": 27.5571,
+   "flops_g": 85.614,
+   "attention_flops_g": 6.5929,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov13n": {
+   "t4_ms": 3.258,
+   "raw_ms": [
+    2.9997,
+    2.9978
+   ],
+   "spread_pct": 0.06,
+   "clock_mhz_temp_c_power_w": [
+    1575.0,
+    57.81,
+    39.18
+   ],
+   "onnx_sha256": "f4a095b7da9ded55e8811c995742385543511ab2ad1e94b3d28139fc9a8f7234",
+   "params_m": 2.4793,
+   "flops_g": 6.2601,
+   "attention_flops_g": 0.988,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov13s": {
+   "t4_ms": 5.486,
+   "raw_ms": [
+    5.0637,
+    5.0349
+   ],
+   "spread_pct": 0.57,
+   "clock_mhz_temp_c_power_w": [
+    1590.0,
+    57.34,
+    36.85
+   ],
+   "onnx_sha256": "78c3691ed8888de27388350518a4bb59fc886505117d39457bf6d6648adfb16c",
+   "params_m": 9.0255,
+   "flops_g": 20.1348,
+   "attention_flops_g": 1.9857,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov13x": {
+   "t4_ms": 26.805,
+   "raw_ms": [
+    24.58,
+    24.7626
+   ],
+   "spread_pct": 0.74,
+   "clock_mhz_temp_c_power_w": [
+    1290.0,
+    57.78,
+    68.97
+   ],
+   "onnx_sha256": "f6316c00867363a7b81bcc6f31a76fea2e488fcb02558e8d00aee5625dae524c",
+   "params_m": 63.9484,
+   "flops_g": 190.2974,
+   "attention_flops_g": 9.9189,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov8l": {
+   "t4_ms": 10.754,
+   "raw_ms": [
+    9.8939,
+    9.9017
+   ],
+   "spread_pct": 0.08,
+   "clock_mhz_temp_c_power_w": [
+    1530.0,
+    57.5,
+    68.9
+   ],
+   "onnx_sha256": "25a003a363d83afc430b49acab886cd9257502530788b3c90f47194939281d12",
+   "params_m": 43.6683,
+   "flops_g": 165.1485,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov8l-obb": {
+   "t4_ms": 23.44,
+   "raw_ms": [
+    21.5703,
+    21.5771
+   ],
+   "spread_pct": 0.03,
+   "clock_mhz_temp_c_power_w": [
+    1170.0,
+    57.72,
+    68.73
+   ],
+   "onnx_sha256": "774b7298e1df47c22bec7fd4cd07b7fe6f4a2d0c17c792180e1baadf954a2f62",
+   "params_m": 44.4666,
+   "flops_g": 431.5045,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    1024,
+    1024
+   ]
+  },
+  "yolov8l-pose": {
+   "t4_ms": 10.945,
+   "raw_ms": [
+    10.0725,
+    10.0744
+   ],
+   "spread_pct": 0.02,
+   "clock_mhz_temp_c_power_w": [
+    1365.0,
+    57.84,
+    41.16
+   ],
+   "onnx_sha256": "f83c2aa3fe2c599f6a22dd863b6db36c581184c932355d477b6a95068fc12a32",
+   "params_m": 44.4656,
+   "flops_g": 168.55,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov8l-seg": {
+   "t4_ms": 12.764,
+   "raw_ms": [
+    11.7451,
+    11.7515
+   ],
+   "spread_pct": 0.05,
+   "clock_mhz_temp_c_power_w": [
+    1230.0,
+    58.0,
+    66.44
+   ],
+   "onnx_sha256": "c2232e09795cfaa15bd611a28cb1454a61309f6433893b12b45e10240d56f6f5",
+   "params_m": 45.9736,
+   "flops_g": 210.3929,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov8m": {
+   "t4_ms": 6.787,
+   "raw_ms": [
+    6.2383,
+    6.2488
+   ],
+   "spread_pct": 0.74,
+   "clock_mhz_temp_c_power_w": [
+    1305.0,
+    57.31,
+    68.78
+   ],
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ],
+   "onnx_sha256": "fff457096c955fc68b511c16f69ea1a7dca70cfb337623bab723fdb02e398283",
+   "params_m": 25.8861,
+   "flops_g": 78.9367,
+   "attention_flops_g": 0.0
+  },
+  "yolov8m-obb": {
+   "t4_ms": 14.965,
+   "raw_ms": [
+    13.7811,
+    13.7669
+   ],
+   "spread_pct": 0.1,
+   "clock_mhz_temp_c_power_w": [
+    1320.0,
+    58.0,
+    66.84
+   ],
+   "onnx_sha256": "17333cfc7c217a63947180d220305d71dcc9ce61fcd270d67689f13554a33f91",
+   "params_m": 26.4088,
+   "flops_g": 207.0216,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    1024,
+    1024
+   ]
+  },
+  "yolov8m-pose": {
+   "t4_ms": 6.976,
+   "raw_ms": [
+    6.4617,
+    6.3795
+   ],
+   "spread_pct": 1.29,
+   "clock_mhz_temp_c_power_w": [
+    1335.0,
+    58.16,
+    68.93
+   ],
+   "onnx_sha256": "4f12c62df8b28f65df974251cf3f80c3501cefa3136b7537e102e31f753237e5",
+   "params_m": 26.4476,
+   "flops_g": 81.0224,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov8m-seg": {
+   "t4_ms": 8.116,
+   "raw_ms": [
+    7.472,
+    7.4687
+   ],
+   "spread_pct": 0.04,
+   "clock_mhz_temp_c_power_w": [
+    1470.0,
+    58.0,
+    46.41
+   ],
+   "onnx_sha256": "40d9f8ecbcb8c77eb1b9dd7e325a54d2d5c2cbaf25ea86a2d083a921be7355dc",
+   "params_m": 27.2687,
+   "flops_g": 104.5382,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov8n": {
+   "t4_ms": 1.651,
+   "raw_ms": [
+    1.5195,
+    1.5196
+   ],
+   "spread_pct": 0.01,
+   "clock_mhz_temp_c_power_w": [
+    1575.0,
+    57.88,
+    35.47
+   ],
+   "onnx_sha256": "05544fcdaf4af190ab55ef95a686440e347a7735b8aa342e817d9a96e04f0ada",
+   "params_m": 3.1519,
+   "flops_g": 8.744,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov8n-obb": {
+   "t4_ms": 3.238,
+   "raw_ms": [
+    2.9674,
+    2.9922
+   ],
+   "spread_pct": 0.84,
+   "clock_mhz_temp_c_power_w": [
+    1575.0,
+    57.66,
+    43.34
+   ],
+   "onnx_sha256": "3b55bcc98b84741f446ff204b3f55d77e2de2842fdc042f12c568c2b54aa9105",
+   "params_m": 3.0801,
+   "flops_g": 21.3586,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    1024,
+    1024
+   ]
+  },
+  "yolov8n-pose": {
+   "t4_ms": 1.723,
+   "raw_ms": [
+    1.5881,
+    1.5827
+   ],
+   "spread_pct": 0.34,
+   "clock_mhz_temp_c_power_w": [
+    1530.0,
+    57.78,
+    37.34
+   ],
+   "onnx_sha256": "8cf281bc973f1009a624faa2841b7dc74792bb26290d932666a05f2144da4382",
+   "params_m": 3.29,
+   "flops_g": 9.1777,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov8n-seg": {
+   "t4_ms": 1.958,
+   "raw_ms": [
+    1.8027,
+    1.8021
+   ],
+   "spread_pct": 0.03,
+   "clock_mhz_temp_c_power_w": [
+    1545.0,
+    57.97,
+    42.41
+   ],
+   "onnx_sha256": "6238fdf6bf4a073527fe4d70c1550b67e2248e1d1c6e953c820b26bc5daf05a1",
+   "params_m": 3.4043,
+   "flops_g": 12.0028,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov8s": {
+   "t4_ms": 2.981,
+   "raw_ms": [
+    2.7471,
+    2.7407
+   ],
+   "spread_pct": 0.23,
+   "clock_mhz_temp_c_power_w": [
+    1575.0,
+    57.72,
+    34.24
+   ],
+   "onnx_sha256": "d3a834a9c577a290dc056cd004803b130d0e7c2ff810d5d8d2ce5fe4f4b7d630",
+   "params_m": 11.1565,
+   "flops_g": 28.6026,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov8s-obb": {
+   "t4_ms": 6.367,
+   "raw_ms": [
+    5.8644,
+    5.8553
+   ],
+   "spread_pct": 0.15,
+   "clock_mhz_temp_c_power_w": [
+    1485.0,
+    57.84,
+    32.98
+   ],
+   "onnx_sha256": "cccec8d71c3fee3c59c81dadd100cc135fac90f10587719049133d4571d06559",
+   "params_m": 11.4174,
+   "flops_g": 75.3766,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    1024,
+    1024
+   ]
+  },
+  "yolov8s-pose": {
+   "t4_ms": 3.165,
+   "raw_ms": [
+    2.9138,
+    2.9129
+   ],
+   "spread_pct": 0.03,
+   "clock_mhz_temp_c_power_w": [
+    1410.0,
+    58.19,
+    68.61
+   ],
+   "onnx_sha256": "e0fbafa0d83bfb63fe5c2963503fd3d36a2fa62bc569497e93f8cfdda718cb34",
+   "params_m": 11.6157,
+   "flops_g": 30.1858,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov8s-seg": {
+   "t4_ms": 3.689,
+   "raw_ms": [
+    3.4127,
+    3.3781
+   ],
+   "spread_pct": 1.02,
+   "clock_mhz_temp_c_power_w": [
+    1485.0,
+    57.97,
+    66.57
+   ],
+   "onnx_sha256": "325b46862281b39d7a1f88a53e84fa23f67862fe8a7b04f31e2b3b210b0b580d",
+   "params_m": 11.8106,
+   "flops_g": 40.0862,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov8x": {
+   "t4_ms": 16.71,
+   "raw_ms": [
+    15.3868,
+    15.3726
+   ],
+   "spread_pct": 0.09,
+   "clock_mhz_temp_c_power_w": [
+    1560.0,
+    57.72,
+    33.04
+   ],
+   "onnx_sha256": "180769835be7a9356f69c38b4112a585885604ae1237425417589530028eb400",
+   "params_m": 68.2006,
+   "flops_g": 257.8043,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov8x-obb": {
+   "t4_ms": 40.101,
+   "raw_ms": [
+    36.8961,
+    36.9213
+   ],
+   "spread_pct": 0.07,
+   "clock_mhz_temp_c_power_w": [
+    1530.0,
+    57.72,
+    57.85
+   ],
+   "onnx_sha256": "fa0740bf1cf3d3b6419436ec80689a89cd13dc45d6201817b8436e1bbcc8d05a",
+   "params_m": 69.4635,
+   "flops_g": 673.8336,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    1024,
+    1024
+   ]
+  },
+  "yolov8x-pose": {
+   "t4_ms": 16.946,
+   "raw_ms": [
+    15.5938,
+    15.6006
+   ],
+   "spread_pct": 0.04,
+   "clock_mhz_temp_c_power_w": [
+    1125.0,
+    58.0,
+    67.06
+   ],
+   "onnx_sha256": "6c33c30af10b0b3a27a93cbc9a83e23de7827bed64a90b771fe43414d92386e5",
+   "params_m": 69.4622,
+   "flops_g": 263.2082,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov8x-seg": {
+   "t4_ms": 19.952,
+   "raw_ms": [
+    18.238,
+    18.4892
+   ],
+   "spread_pct": 1.38,
+   "clock_mhz_temp_c_power_w": [
+    1290.0,
+    57.84,
+    69.26
+   ],
+   "onnx_sha256": "31e128aed850777c2d15a387eb5c8570033e02ca3cb96c67ecd4e21742844099",
+   "params_m": 71.7977,
+   "flops_g": 328.3569,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov9c": {
+   "t4_ms": 8.065,
+   "raw_ms": [
+    7.424,
+    7.4215
+   ],
+   "spread_pct": 0.03,
+   "clock_mhz_temp_c_power_w": [
+    1380.0,
+    58.06,
+    68.0
+   ],
+   "onnx_sha256": "c84e2b75bb142e4c53e2fac70a1962ea4c58095d05670467cb60d9ba0fc25f3f",
+   "params_m": 25.3809,
+   "flops_g": 102.6534,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov9c-seg": {
+   "t4_ms": 10.216,
+   "raw_ms": [
+    9.3531,
+    9.4525
+   ],
+   "spread_pct": 1.06,
+   "clock_mhz_temp_c_power_w": [
+    1500.0,
+    57.94,
+    32.94
+   ],
+   "onnx_sha256": "a9b812fa2b6e0a52a4fcf14e19ecf17e0934060388b294fdffaf29132b1bde3c",
+   "params_m": 27.6862,
+   "flops_g": 147.8978,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov9e": {
+   "t4_ms": 18.806,
+   "raw_ms": [
+    17.3256,
+    17.292
+   ],
+   "spread_pct": 0.19,
+   "clock_mhz_temp_c_power_w": [
+    1335.0,
+    58.09,
+    37.66
+   ],
+   "onnx_sha256": "f382b748fd69cc50b759252e16e871048a0384fd14473e90e015d01cbe9dd2bc",
+   "params_m": 57.4381,
+   "flops_g": 189.4624,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov9e-seg": {
+   "t4_ms": 21.029,
+   "raw_ms": [
+    19.3488,
+    19.3617
+   ],
+   "spread_pct": 0.07,
+   "clock_mhz_temp_c_power_w": [
+    1095.0,
+    58.06,
+    53.58
+   ],
+   "onnx_sha256": "105703ee9a7526d1e614a40fb4292fead4f0a072ed4d9163e5a0eb68216f5183",
+   "params_m": 59.7434,
+   "flops_g": 234.7068,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov9m": {
+   "t4_ms": 7.422,
+   "raw_ms": [
+    6.8269,
+    6.8348
+   ],
+   "spread_pct": 0.12,
+   "clock_mhz_temp_c_power_w": [
+    1230.0,
+    58.12,
+    34.47
+   ],
+   "onnx_sha256": "939b226db04f4ff82ce82f330c387c6b809fc482b285205a82a60979c85477d4",
+   "params_m": 20.0708,
+   "flops_g": 76.8256,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov9s": {
+   "t4_ms": 4.042,
+   "raw_ms": [
+    3.7198,
+    3.72
+   ],
+   "spread_pct": 0.01,
+   "clock_mhz_temp_c_power_w": [
+    1455.0,
+    58.22,
+    69.86
+   ],
+   "onnx_sha256": "890c19529701df4b4db66862eda6407f42f24cbe1d91dd743186aeccf33d4fb8",
+   "params_m": 7.198,
+   "flops_g": 26.8954,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  },
+  "yolov9t": {
+   "t4_ms": 2.596,
+   "raw_ms": [
+    2.3884,
+    2.3895
+   ],
+   "spread_pct": 0.05,
+   "clock_mhz_temp_c_power_w": [
+    1575.0,
+    58.12,
+    65.41
+   ],
+   "onnx_sha256": "cde696bfeafc862b86e78da7de6cf41d5e6a0322906d9ca7f7121759bae3c9d4",
+   "params_m": 2.094,
+   "flops_g": 8.2287,
+   "attention_flops_g": 0.0,
+   "input": [
+    1,
+    3,
+    640,
+    640
+   ]
+  }
+ },
+ "date": "2026-12-24",
+ "failed": []
+}

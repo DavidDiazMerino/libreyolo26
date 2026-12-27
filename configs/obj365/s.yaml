@@ -1,0 +1,37 @@
+# LibreYOLO26s-obj365.
+# Original run: v11_s_b2_128_192_256_d1_obj365_e60
+extends: base.yaml
+run_name: LibreYOLO26s-obj365
+
+# Data
+workers: 12
+prefetch: 4
+
+# Model
+size: s
+backbone: hgnetv2_b2.ssld_stage2_ft_in1k
+backbone_ckpt: hf://Peterande/D-FINE/dfine_m_obj365.pth
+strip_lab: true
+lab_anneal_epochs: 2
+neck_channels: "128,192,256"
+neck_depth: 1
+pan_p5_context: peg_bn_attn
+
+# Training
+epochs: 60
+batch: 64
+grad_accum: 1
+lr: 0.0016
+lr_backbone_mult: 0.2
+warmup_epochs: 0.5
+weight_decay: 0.05
+drop_path: 0.0
+seed: 42
+
+# Augmentation
+mixup_prob: 0.15
+close_mosaic: 6
+
+# Evaluation
+eval_interval: 2
+sync_interval: 1

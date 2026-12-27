@@ -1,0 +1,67 @@
+# Pose estimation, fine-tuning on COCO keypoints.
+# Settings shared by all sizes.
+# Batch: the released models saw 64 images per step, over all GPUs.
+
+# Data
+task: pose
+dataset: coco2017
+data_dir: ./datasets
+imgsz: 640
+workers: 8
+prefetch: 4
+
+# Model
+lab_anneal_epochs: 0
+no_input_norm: true
+neck_down: scdown
+sppf_shortcut: true
+p5_context: peg_bn_attn
+p2_fusion: false
+head_type: dw_cls
+signed_ltrb: true
+num_keypoints: 17
+kpt_blocks: 3
+kpt_tower_type: dense
+box_to_kpt: true
+pose_p45_only: true
+pose_dcc: true
+pose_hm_aux: true
+pose_oks_iou: true
+pose_uncert_loss: none
+
+# Losses
+l1_weight: 0.75
+pose_hm_aux_weight: 2.0
+kobj_weight: 2.0
+pose_oks_iou_weight: 1.5
+pose_tal_weight: 0.5
+pose_cls_oks_weight: 0.0
+small_p3_conflict: true
+kpt_weight: 16.0
+pose_dcc_oks_weight: 8.0
+pose_mle_weight: 5.0
+
+# Training
+batch: 16
+grad_accum: 1
+optimizer: muadamw
+freeze_backbone_epochs: 0
+no_freeze_stem: true
+ema_decay: 0.9996
+seed: 42
+channels_last: true
+compile: default
+
+# Augmentation
+mosaic_prob: 1.0
+copy_paste: 0.0
+pose_degrees: 0.0
+pose_bg_ratio: 0.05
+
+# Evaluation
+eval_interval: 5
+eval_every_mosaic_off: true
+eval_ema: true
+eval_iou_thresh: 0.7
+precise_bn: 512
+sync_interval: 5

@@ -1,0 +1,30 @@
+# LibreYOLO26xl.
+# Original run: v17_coco_ft_xl_s2_a2_l2sp
+extends: base.yaml
+run_name: LibreYOLO26xl
+
+# Model
+size: xl
+backbone: hgnetv2_b5.ssld_stage2_ft_in1k
+init_ckpt: ""  # path to LibreYOLO26xl-obj365.pt
+strip_lab: false
+neck_channels: "304,432,544"
+neck_depth: 3
+pan_p5_context: peg_bn_attn
+p2_bridge: box
+head_box_widths: "96,128,160"
+head_cls_widths: "304,368,432"
+
+# Training
+lr: 2.0e-4
+lr_backbone_mult: 0.06
+lr_neck_mult: 0.4
+lr_head_trunk_mult: 0.4
+weight_decay: 0.1
+l2sp_weight: 0.06
+drop_path: 0.2
+
+# Augmentation
+mixup_prob: 0.25
+copy_paste: 0.45
+scale_jitter: 0.8
