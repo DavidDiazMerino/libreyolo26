@@ -175,7 +175,7 @@ Click a task to open it.
 [`benchmarks/`](benchmarks/) has the scripts and raw results behind our numbers. Two kinds of score cannot be repeated from it: fine-tuning was run with a script that is not here, and the oriented boxes of other families were scored with Ultralytics, so only the results are here.
 
 - **Accuracy:** LibreYOLO26 scores use the released weights in FP16, on all 5,000 COCO val2017 images and, for classification, all 50,000 ImageNet-1K validation images. Other families are as published by their authors, except oriented boxes, where we scored every family on the 458 DOTA-v1.0 validation images at 1024 px without tiling. Ultralytics scores pose on the 2,346 images with labelled people, where LibreYOLO26 scores 57.3 to 72.7.
-- **Latency:** Model forward pass only (no NMS), batch 1, FP16, TensorRT 10.9 on an NVIDIA T4. All models in a chart are timed in the same session on the same card. Compare times within each chart rather than against external tables. LibreYOLO26 pose includes keypoint decoding for 20 people.
+- **Latency:** Model forward pass only (no NMS), batch 1, FP16, TensorRT 10.9 on an NVIDIA T4. All models in a chart are timed in the same session on the same card. Compare times within each chart rather than against external tables. LibreYOLO26 pose includes keypoint decoding for 20 people. ONNX files from `model.export()` decode 300 candidates to miss nobody, so they are slower than these times.
 - **FLOPs:** 2 x multiply-adds. Other families use author-published params and FLOPs, except YOLO-NAS which we counted directly.
 - **Pretraining:** LibreYOLO26 COCO models pretrain on ImageNet and Objects365. YOLO26 and YOLO-NAS also use Objects365. The oriented box models are trained on DOTA.
 

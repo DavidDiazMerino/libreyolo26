@@ -175,7 +175,7 @@ model.export(format="onnx")  # needs: pip install "libreyolo[onnx]"
 [`benchmarks/`](benchmarks/) 提供我们各项数值背后的脚本和原始结果。有两类精度无法由此复现：微调精度所用的脚本不在本仓库中；其他系列的旋转框精度使用 Ultralytics 评测，这里只提供结果。
 
 - **精度**：LibreYOLO26 的精度使用发布的权重以 FP16 测得：COCO 任务使用 val2017 全部 5,000 张图像，分类使用 ImageNet-1K 全部 50,000 张验证图像。其他系列采用其作者公布的数值；旋转框除外，我们统一在 458 张 DOTA-v1.0 验证图像上以 1024 px、不切片的方式评测所有系列。Ultralytics 的姿态精度只在 2,346 张含有人体标注的图像上评测，LibreYOLO26 在这些图像上为 57.3 至 72.7。
-- **延迟**：仅包含模型前向推理，不含 NMS，测试条件为 NVIDIA T4、TensorRT 10.9、FP16、batch 1。同一张图表中的所有模型都在同一张显卡的同一次会话中完成测试。这些数值适合相互比较，不宜与其他来源的延迟直接对比。LibreYOLO26 的姿态延迟包含 20 个人的关键点解码。
+- **延迟**：仅包含模型前向推理，不含 NMS，测试条件为 NVIDIA T4、TensorRT 10.9、FP16、batch 1。同一张图表中的所有模型都在同一张显卡的同一次会话中完成测试。这些数值适合相互比较，不宜与其他来源的延迟直接对比。LibreYOLO26 的姿态延迟包含 20 个人的关键点解码。`model.export()` 导出的 ONNX 文件会解码 300 个候选目标以避免漏检，因此比这里的数值慢。
 - **FLOPs**：为乘加次数的 2 倍。其他系列的参数量和 FLOPs 采用其作者公布的数值，YOLO-NAS 由我们直接统计。
 - **预训练**：LibreYOLO26 的 COCO 模型使用了 ImageNet 和 Objects365 预训练。YOLO26 和 YOLO-NAS 同样使用了 Objects365。旋转框模型使用 DOTA 训练。
 
