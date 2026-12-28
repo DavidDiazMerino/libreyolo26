@@ -6,6 +6,7 @@ authors:
   - family-names: Ceccon
     given-names: Xuban
     orcid: "https://orcid.org/0009-0002-1914-7101"
+doi: 10.5281/zenodo.25725781
 license: Apache-2.0
 url: "https://github.com/LibreYOLO/libreyolo26"
 repository-code: "https://github.com/LibreYOLO/libreyolo26"

@@ -241,11 +241,11 @@ python -m ly26 configs/det/m.yaml init_ckpt=LibreYOLO26m-obj365.pt batch=16
 ## 引用
 
 ```bibtex
-@misc{libreyolo26,
+@software{libreyolo26,
   title  = {LibreYOLO26},
   author = {Ceccon, Xuban},
   year   = {2026},
-  howpublished = {GitHub repository},
+  doi    = {10.5281/zenodo.25725781},
   url    = {https://github.com/LibreYOLO/libreyolo26}
 }
 ```
