@@ -55,11 +55,14 @@ if __name__ == "__main__":
     ap.add_argument("weights", nargs="+", type=Path)
     ap.add_argument("--out", type=Path, default=Path("onnx"))
     ap.add_argument("--people", type=int, default=20, help="candidates that a pose model turns into keypoints")
+    ap.add_argument("--fp16", action="store_true", help="Export FP16 weights and input for strongly typed TensorRT engines")
     a = ap.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)
     for f in a.weights:
         model, size = load(f, a.people)
         x = torch.rand(1, 3, size, size, generator=torch.Generator().manual_seed(7))
+        if a.fp16:
+            model, x = model.half(), x.half()
         torch.onnx.export(model, x, str(a.out / f"{f.stem}.onnx"), opset_version=17, input_names=["images"],
                           do_constant_folding=True, dynamo=False)
         print(a.out / f"{f.stem}.onnx", flush=True)

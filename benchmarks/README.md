@@ -16,6 +16,8 @@ Scripts, raw results and charts behind the LibreYOLO26 numbers.
 | [`update.py`](update.py) | Copy new results into `results.json` and the README tables |
 | [`charts.py`](charts.py) | Draw the charts |
 
+[DGX Spark detection measurements](SPARK.md) use a separate, unscaled GB10 protocol.
+
 ## Usage
 
 Python 3.11 or newer, an NVIDIA GPU for accuracy, and a [Modal](https://modal.com) account for the T4.

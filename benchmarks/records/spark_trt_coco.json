@@ -1,0 +1,77 @@
+{
+ "LibreYOLO26n": {
+  "onnx_sha256": "3cace2ac4078a1b17fc43b73ff67acd63b774da4056b6d9a05022e7bd6d5b7ce",
+  "engine_sha256": "effa74dab338a34c1868edaa0d3d0b36b883634f349b3453abed7b6fa4d5a211",
+  "tensorrt": "11.1.0.106",
+  "gpu": "NVIDIA GB10",
+  "all": {
+   "images": 5000,
+   "mAP50_95": 41.766,
+   "mAP50": 59.146,
+   "mAP75": 45.298,
+   "APs": 23.195,
+   "APm": 46.587,
+   "APl": 56.902
+  }
+ },
+ "LibreYOLO26s": {
+  "onnx_sha256": "9eb0d08035ef4f9ec479181b6e5547c2147838c4df56e8bb0c8580f670649e17",
+  "engine_sha256": "9c95260531c8fea7ac151d44129138c3c5e54d2d6abc2a001f3eb811a5ea65d9",
+  "tensorrt": "11.1.0.106",
+  "gpu": "NVIDIA GB10",
+  "all": {
+   "images": 5000,
+   "mAP50_95": 50.743,
+   "mAP50": 68.543,
+   "mAP75": 55.216,
+   "APs": 31.968,
+   "APm": 55.133,
+   "APl": 68.061
+  }
+ },
+ "LibreYOLO26m": {
+  "onnx_sha256": "85f3b6ff0da2db40cabe90f1f50d332663b62ff20b8dd1c766d36db29925d438",
+  "engine_sha256": "751b8bd9bcb713436e69ce6e6d5f694f1cc1bbbb3516503ca79482a884dee11b",
+  "tensorrt": "11.1.0.106",
+  "gpu": "NVIDIA GB10",
+  "all": {
+   "images": 5000,
+   "mAP50_95": 52.378,
+   "mAP50": 70.227,
+   "mAP75": 57.267,
+   "APs": 34.422,
+   "APm": 57.161,
+   "APl": 68.958
+  }
+ },
+ "LibreYOLO26l": {
+  "onnx_sha256": "26c784a687fb16ea494ecaac76e5943d969e415d833e1ae6c5392dc884a3ed05",
+  "engine_sha256": "8c12552698e48f808df3efe317f345559213cc0c54bcd95980520a6f64bb8a3a",
+  "tensorrt": "11.1.0.106",
+  "gpu": "NVIDIA GB10",
+  "all": {
+   "images": 5000,
+   "mAP50_95": 55.909,
+   "mAP50": 73.601,
+   "mAP75": 61.064,
+   "APs": 37.998,
+   "APm": 60.904,
+   "APl": 72.72
+  }
+ },
+ "LibreYOLO26xl": {
+  "onnx_sha256": "e03de52fc5a69b3dedfab440f2305df6620f802058f08141ad23e345d74ff31d",
+  "engine_sha256": "8d3781be28b61e7ad9c2f2cf5210b8cd64cd7a6c2938f9a89f6be01f9f54e5ed",
+  "tensorrt": "11.1.0.106",
+  "gpu": "NVIDIA GB10",
+  "all": {
+   "images": 5000,
+   "mAP50_95": 57.724,
+   "mAP50": 75.378,
+   "mAP75": 63.101,
+   "APs": 41.753,
+   "APm": 62.239,
+   "APl": 74.389
+  }
+ }
+}
